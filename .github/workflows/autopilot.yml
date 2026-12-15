@@ -1,0 +1,28 @@
+name: autopilot in HubSpot
+on:
+  workflow_dispatch:
+    inputs:
+      cmd: {description: "ping, seed or run", default: "ping"}
+      pass: {description: "pass number for run", default: "1"}
+permissions:
+  contents: write
+jobs:
+  hubspot:
+    runs-on: ubuntu-latest
+    concurrency: hubspot
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - run: python scripts/autopilot.py "${{ inputs.cmd }}" --pass "${{ inputs.pass }}"
+        env:
+          HUBSPOT_TOKEN: ${{ secrets.HUBSPOT_TOKEN }}
+      - name: commit the pass log
+        if: inputs.cmd == 'run'
+        run: |
+          git config user.name "Pranav Gudise"
+          git config user.email "273664482+pg2342-hub@users.noreply.github.com"
+          git add runs
+          git commit -m "Record HubSpot pass ${{ inputs.pass }}" || echo "nothing new"
+          git pull --rebase && git push
