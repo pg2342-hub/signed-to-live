@@ -271,18 +271,18 @@ function results() {
   const ks = Object.keys(runs).sort();
   if (ks.length) {
     const tot = ks.map(k => runs[k]);
-    const fin = tot.slice(1);
-    rows.push([`Drafts that passed every check, final ${fin.length} runs`, `${fin.reduce((a, r) => a + r.passed, 0)} of ${fin.reduce((a, r) => a + r.drafts, 0)}`, `${fin.map(r => r.passed).join(", ")} of ${tot[0].drafts} a run (a kickoff for each of 50 agencies, a nudge for each stalled rollout). Every held draft left out the agency's own on-time start figure, and became a write-by-hand task. The last run is the one posted to HubSpot.`]);
+    const fin = tot;
+    rows.push([`Drafts that passed every check, ${fin.length} final runs`, `${fin.reduce((a, r) => a + r.passed, 0)} of ${fin.reduce((a, r) => a + r.drafts, 0)}`, `${fin.map(r => r.passed).join(", ")} of ${tot[0].drafts} a run (a kickoff for each of 50 agencies, a nudge for each stalled rollout). Every held draft left out one of the agency's own CMS figures the kickoff call should raise, and became a write-by-hand task. The last run is the one posted to HubSpot.`]);
   }
   $("#res").innerHTML = rows.map(r => `<div class="rrow"><div class="what">${r[0]}</div><div class="score"><b>${r[1]}</b></div><p>${r[2]}</p></div>`).join("") || `<div class="rrow"><p>The HubSpot run is recorded here once it has run.</p></div>`;
   const stalled = R.test.filter(t => t.stalled.length).length;
   $("#respoint").textContent = `50 test agencies were marked as won deals in a sandbox HubSpot account, spread across sizes and states. The autopilot opened a rollout for each, then ran the weekly check: ${stalled} moved to At risk with a drafted nudge, the rest to Live.`;
-  $("#resnote").textContent = R.spend_usd ? `Claude (claude-opus-5-5, Message Batches API) cost $${R.spend_usd.toFixed(2)} for ${R.draft_requests} drafts across every run.` : "";
+  $("#resnote").textContent = R.spend_usd ? `Claude (claude-opus-5-5, Message Batches API) cost $${R.spend_usd.toFixed(2)} for ${R.draft_requests} drafts across every run, development included.` : "";
 }
 
 function national() {
   const n = R.national;
-  $("#natpoint").textContent = `CMS has two years of episodes for ${fmt(n.sized)} of ${fmt(n.agencies)} agencies. At the default settings, the median one needs ${n.median_charting_clinicians} clinicians trained, and ${fmt(n.on_target)} of those ${fmt(n.sized)} fit inside the 14-day go-live target.`;
+  $("#natpoint").textContent = `CMS has two years of episodes and a nursing or therapy line for ${fmt(n.sized)} of ${fmt(n.agencies)} agencies. At the default settings, the median one needs ${n.median_charting_clinicians} clinicians trained, and ${fmt(n.on_target)} of those ${fmt(n.sized)} fit inside the 14-day go-live target.`;
   const W = 640, H = 200, L = 120, bw = 64, max = Math.max(...n.bands.map(b => b.n));
   let s = "";
   n.bands.forEach((b, i) => {

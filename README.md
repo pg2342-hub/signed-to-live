@@ -14,25 +14,26 @@ Page: https://pranavgudise.dev/signed-to-live/ (pick any of the 12,409 Medicare-
 
 ## Results
 
-**Across all 12,409 agencies** (CMS Care Compare, October 2026 file): 9,500 have an episode count, so they can be sized. The median one needs 4 clinicians trained. At the default settings, 9,477 of those 9,500 fit inside the 14-day go-live target; the other 23 need a third training session a day or super users trained first. 2,376 of 8,775 agencies with a timely-start score start care more than 3 points under the national rate, and 2,020 of 7,356 send health information to the next provider more than 10 points under it. Both become items to raise at kickoff.
+**Across all 12,409 agencies** (CMS Care Compare, October 2026 file): 8,541 have both an episode count and a nursing or therapy line, so they can be sized; the other 3,868 get a ticket that asks for the roster first. The median sized agency needs 4 clinicians trained. At the default settings, 8,518 of the 8,541 fit inside the 14-day go-live target; the other 23 need a third training session a day or super users trained first. 2,376 of 8,775 agencies with a timely-start score start care more than 3 points under the national rate, and 2,020 of 7,356 send health information to the next provider more than 10 points under it. Both become items to raise at kickoff.
 
-**In a real HubSpot account.** 50 agencies, stratified by size across states, were marked as won test deals in a sandbox account.
+**In a real HubSpot account.** 50 agencies, stratified by size across states, were marked as won test deals in a sandbox account, signed January 13, 2027.
 
 | Pass | Won deals read | Rollouts opened | Writes | Moved to At risk |
 |---|---|---|---|---|
-| 1 | 50 | 50 | 1,153 (50 tickets, 366 tasks, 60 notes, 576 links, 50 companies, 1 pipeline, 50 stage moves) | 13 |
+| 1 | 50 | 50 | 1,152 (50 tickets, 368 tasks, 58 notes, 576 links, 50 companies, 50 stage moves) | 13 |
 | 2 | 50 | 0 | 0 (103 read calls) | 0 |
+
+The 13 At risk moves come from the invented weekly charting numbers. A first run of the same test, with a December signing date that put training on Christmas Eve, was archived to HubSpot's recycle bin and run again.
 
 **Claude drafts** (claude-opus-5-5, Batches API): 63 drafts per run, 50 kickoff emails and 13 nudges.
 
 | Run | Pass every check | Held for a person |
 |---|---|---|
-| 1 (after the fix loop) | 63 | 0 |
-| 2 | 63 | 0 |
-| 3 | 61 | 2 |
-| 4 (posted to HubSpot) | 60 | 3 |
+| 1 | 61 | 2 |
+| 2 | 60 | 3 |
+| 3 (posted to HubSpot) | 58 | 5 |
 
-All five held drafts across the final three runs left out the agency's own on-time start figure, the one number the kickoff call is meant to raise. The prompt and the checks were fixed after run 1 on these same 50 agencies, and two checks were loosened after run 2 when they held drafts that were fine (a dropped "Ltd", and a name only in the subject), so the results are tuned on the agencies they report. All Claude runs cost $2.63.
+Every held draft left out one of the agency's own CMS figures that the kickoff call is meant to raise, most often the on-time start rate. The prompt and checks were tuned in earlier runs on these same 50 agencies, so the results are tuned on the agencies they report. The three final runs cost $1.80; every Claude run for this build, development included, cost $4.43.
 
 ## Data
 
