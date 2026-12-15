@@ -22,5 +22,41 @@
    "cache_creation_input_tokens": 705
   },
   "cost_usd": 0.0456
+ },
+ {
+  "run": 2,
+  "label": "final pass",
+  "requests": 63,
+  "usage": {
+   "input_tokens": 25387,
+   "output_tokens": 58568,
+   "cache_read_input_tokens": 44415,
+   "cache_creation_input_tokens": 0
+  },
+  "cost_usd": 0.6409
+ },
+ {
+  "run": 3,
+  "label": "final pass",
+  "requests": 63,
+  "usage": {
+   "input_tokens": 25387,
+   "output_tokens": 57714,
+   "cache_read_input_tokens": 44415,
+   "cache_creation_input_tokens": 0
+  },
+  "cost_usd": 0.6324
+ },
+ {
+  "run": 4,
+  "label": "final pass",
+  "requests": 63,
+  "usage": {
+   "input_tokens": 25387,
+   "output_tokens": 59006,
+   "cache_read_input_tokens": 44415,
+   "cache_creation_input_tokens": 0
+  },
+  "cost_usd": 0.6453
  }
 ]
