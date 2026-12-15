@@ -22,8 +22,99 @@
   "VISITS_PER_PERIOD": 8.4,
   "WEEKS_TRACKED": 4
  },
- "draft_requests": 256,
- "draft_runs": {},
+ "draft_requests": 445,
+ "draft_runs": {
+  "1": {
+   "drafts": 63,
+   "held": [
+    {
+     "ccn": "387075",
+     "kind": "kickoff",
+     "problems": [
+      "kickoff item not raised: Care started on time in 77.9% of admissi..."
+     ]
+    },
+    {
+     "ccn": "317075",
+     "kind": "kickoff",
+     "problems": [
+      "kickoff item not raised: Care started on time in 87.3% of admissi..."
+     ]
+    }
+   ],
+   "passed": 61
+  },
+  "2": {
+   "drafts": 63,
+   "held": [
+    {
+     "ccn": "387075",
+     "kind": "kickoff",
+     "problems": [
+      "kickoff item not raised: Care started on time in 77.9% of admissi..."
+     ]
+    },
+    {
+     "ccn": "297241",
+     "kind": "kickoff",
+     "problems": [
+      "kickoff item not raised: Care started on time in 88.6% of admissi..."
+     ]
+    },
+    {
+     "ccn": "347112",
+     "kind": "kickoff",
+     "problems": [
+      "kickoff item not raised: Care started on time in 87.6% of admissi..."
+     ]
+    }
+   ],
+   "passed": 60
+  },
+  "3": {
+   "drafts": 63,
+   "held": [
+    {
+     "ccn": "148092",
+     "kind": "kickoff",
+     "problems": [
+      "kickoff item not raised: Care started on time in 77.7% of admissi...",
+      "kickoff item not raised: Health information reached the next prov..."
+     ]
+    },
+    {
+     "ccn": "387075",
+     "kind": "kickoff",
+     "problems": [
+      "kickoff item not raised: Care started on time in 77.9% of admissi..."
+     ]
+    },
+    {
+     "ccn": "297241",
+     "kind": "kickoff",
+     "problems": [
+      "kickoff item not raised: Care started on time in 88.6% of admissi..."
+     ]
+    },
+    {
+     "ccn": "297211",
+     "kind": "kickoff",
+     "problems": [
+      "kickoff item not raised: Care started on time in 90.8% of admissi...",
+      "kickoff item not raised: Health information reached the next prov..."
+     ]
+    },
+    {
+     "ccn": "108235",
+     "kind": "kickoff",
+     "problems": [
+      "kickoff item not raised: Health information reached the next prov..."
+     ]
+    }
+   ],
+   "passed": 58
+  }
+ },
  "hubspot_passes": [],
  "national": {
   "agencies": 12409,
@@ -65,7 +156,7 @@
   "with_timely": 8775
  },
  "signed": "2027-01-13",
- "spend_usd": 2.63,
+ "spend_usd": 4.43,
  "test": [
   {
    "ccn": "453140",
