@@ -1,0 +1,17 @@
+{
+ "pass": 1,
+ "started": "2026-12-15T07:22:39+00:00",
+ "won_deals_read": 50,
+ "rollouts_opened": 50,
+ "tickets_moved": 50,
+ "writes": {
+  "association": 576,
+  "companies": 50,
+  "notes": 58,
+  "tasks": 368,
+  "ticket_stage": 50,
+  "tickets": 50
+ },
+ "write_total": 1152,
+ "api_calls": 1205
+}
