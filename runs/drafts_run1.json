@@ -709,15 +709,15 @@
    },
    {
     "id": "roster",
-    "sentence": "Please send us your clinician roster by December 23."
+    "sentence": "Please also send us your clinician roster by December 23."
    },
    {
     "id": "training_dates",
-    "sentence": "Please confirm that the training dates of December 24 and December 28 work for your nurses and therapists."
+    "sentence": "Please confirm that December 24 and December 28 work for your team for training."
    }
   ],
-  "body": "Hi [Administrator name],\n\nThank you for signing with us today. We're glad to be working with Renew Home Health and excited to get your team started.\n\nOur kickoff call is on December 18, where we'll walk through the rollout plan together.\n\nTo keep us on schedule, we need three things from you:\n1. Please send us access to your EMR by December 23.\n2. Please send us your clinician roster by December 23.\n3. Please confirm that the training dates of December 24 and December 28 work for your nurses and therapists.\n\nWe know these fall during the holidays, so if either training date is a problem, just let us know and we'll sort out an alternative together.\n\nGo-live is set for December 31.\n\nThanks again, and talk soon on December 18.\n\n[Implementation lead]",
-  "subject": "Renew Home Health kickoff: next steps and key dates"
+  "body": "[Administrator name],\n\nThank you for choosing us. We're glad to be working with Renew Home Health and look forward to getting your team up and running.\n\nOur kickoff call is on December 18.\n\nTo keep the rollout on schedule, we need two things by December 23. Please send us access to your EMR by December 23. Please also send us your clinician roster by December 23.\n\nWe have training planned for December 24 and December 28. Please confirm that December 24 and December 28 work for your team for training. Because these dates fall around the holidays, let us know right away if either one is a problem. We plan to train nurses in two groups (10 and 6 clinicians) and therapists in two groups (10 and 5 clinicians).\n\nGo-live is set for December 31.\n\nThanks again, and talk soon.\n\n[Implementation lead]",
+  "subject": "Welcome aboard, Renew Home Health: kickoff and next steps"
  },
  "kickoff-467231": {
   "asks": [
@@ -885,19 +885,19 @@
   "asks": [
    {
     "id": "emr_access",
-    "sentence": "Please send us access to your EMR by December 23."
+    "sentence": "Please send us EMR access by December 23."
    },
    {
     "id": "roster",
-    "sentence": "Please send us your clinician roster by December 23."
+    "sentence": "Please also send your clinician roster by December 23."
    },
    {
     "id": "training_dates",
-    "sentence": "Please confirm that December 24 works for your team, given the holiday timing."
+    "sentence": "Please confirm that December 24 works for your team, since it falls on Christmas Eve."
    }
   ],
-  "body": "Hi [Administrator name],\n\nThank you for choosing us. We're glad to be working with your team in El Paso, and here is how the next two weeks look.\n\nOur kickoff call is on December 18.\n\nWe need two things from you by December 23:\n1. Please send us access to your EMR by December 23.\n2. Please send us your clinician roster by December 23.\n\nTraining is scheduled for December 24, with one session for your 2 nurses and one for your 2 therapists. Please confirm that December 24 works for your team, given the holiday timing.\n\nGo-live is set for December 31.\n\nOn the call, I'd also like to hear how referrals reach a nurse today.\n\nLooking forward to talking,\n[Implementation lead]",
-  "subject": "Kickoff call December 18: next steps for your rollout"
+  "body": "Hi [Administrator name],\n\nThank you for choosing us, and welcome. We're glad to be working with Amorican Home Health Services, and here is the plan to get your team up and running.\n\n1. Kickoff call: December 18.\n2. Please send us EMR access by December 23.\n3. Please also send your clinician roster by December 23.\n4. Training: December 24, with one session for your nurses and one for your therapists. Please confirm that December 24 works for your team, since it falls on Christmas Eve.\n5. Go-live: December 31.\n\nOn the kickoff call, we'd like to hear how referrals reach a nurse today, since care started on time in 88.3% of your admissions in 2025 against 96.6% nationally.\n\nIf anything above doesn't work, just reply and we'll adjust.\n\nLooking forward to the call,\n[Implementation lead]",
+  "subject": "Welcome aboard: next steps for Amorican Home Health Services"
  },
  "nudge-059167": {
   "asks": [
@@ -1029,14 +1029,14 @@
   "asks": [
    {
     "id": "huddle",
-    "sentence": "Could we hold a 15-minute huddle with the nurses this week to hear what is getting in the way?"
+    "sentence": "Could you set up a 15-minute huddle with the nurses this week so we can hear what is getting in the way?"
    },
    {
     "id": "pairing",
-    "sentence": "Would you also be open to pairing each nurse who is not charting with the AI with a nurse who is?"
+    "sentence": "Would you also be open to pairing each nurse who has not started with a nurse who is already charting with the AI?"
    }
   ],
-  "body": "Hi [Director of nursing name],\n\nThank you for your support since go-live on December 31. Here is how many of your nurses have charted with the AI each week, and the trend is moving down:\n\nWeek 1: 11 of 16\nWeek 2: 10 of 16\nWeek 3: 8 of 16\nWeek 4: 7 of 16\n\nCould we hold a 15-minute huddle with the nurses this week to hear what is getting in the way? I am happy to run it at whatever time suits your team.\n\nWould you also be open to pairing each nurse who is not charting with the AI with a nurse who is? Seeing a colleague use it on a real visit often helps.\n\nThanks, and let me know what works for you.\n\n[Implementation lead]",
+  "body": "Hi [Director of nursing name],\n\nHere is a quick look at AI charting among the nurses at Renew Home Health since go-live on December 31. This is how many nurses charted with the AI each week:\n\n1. Week 1: 11 of 16\n2. Week 2: 10 of 16\n3. Week 3: 8 of 16\n4. Week 4: 7 of 16\n\nThe trend is heading the wrong way, and it is easier to turn around now than later. Could you set up a 15-minute huddle with the nurses this week so we can hear what is getting in the way? Would you also be open to pairing each nurse who has not started with a nurse who is already charting with the AI?\n\nI am happy to join the huddle or help set up the pairs.\n\nThanks,\n[Implementation lead]",
   "subject": "Nurse charting with the AI at Renew Home Health"
  },
  "nudge-517054": {
@@ -1071,14 +1071,14 @@
   "asks": [
    {
     "id": "huddle",
-    "sentence": "Could we hold a 15-minute huddle with your nurses this week to hear what is getting in the way?"
+    "sentence": "Could you hold a 15-minute huddle with the nurses this week to hear what is getting in the way?"
    },
    {
     "id": "pairing",
-    "sentence": "I would also suggest pairing the nurse who has stepped back with the nurse who is charting with the AI each week, so they can share what is working."
+    "sentence": "I would also suggest pairing the nurse who has stopped with the nurse who is still charting with the AI, so they can work through a few visits together."
    }
   ],
-  "body": "Hi [Director of nursing name],\n\nThank you for everything your team did to go live on December 31. Here is how nurse charting with the AI has looked each week since then:\n\nWeek 1: 2 of 2 nurses\nWeek 2: 1 of 2 nurses\nWeek 3: 1 of 2 nurses\nWeek 4: 1 of 2 nurses\n\nBoth nurses started strong, and one has kept charting with the AI every week. Could we hold a 15-minute huddle with your nurses this week to hear what is getting in the way? I would also suggest pairing the nurse who has stepped back with the nurse who is charting with the AI each week, so they can share what is working.\n\nThank you,\n[Implementation lead]",
-  "subject": "Nurse charting with the AI since go-live"
+  "body": "Hi [Director of nursing name],\n\nHere is a quick look at how the nurses at Amorican Home Health Services have been charting with the AI since go-live on December 31.\n\nWeek 1: 2 of 2 nurses charted with the AI.\nWeek 2: 1 of 2.\nWeek 3: 1 of 2.\nWeek 4: 1 of 2.\n\nBoth nurses started strong in week 1. Since then, one has stopped charting with the AI. It helps to find out what got in the way while it is still early.\n\nCould you hold a 15-minute huddle with the nurses this week to hear what is getting in the way? I would also suggest pairing the nurse who has stopped with the nurse who is still charting with the AI, so they can work through a few visits together.\n\nI am happy to join the huddle if that would help.\n\n[Implementation lead]",
+  "subject": "Nurse charting with the AI at Amorican Home Health Services"
  }
 }
