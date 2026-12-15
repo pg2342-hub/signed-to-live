@@ -58,5 +58,41 @@
    "cache_creation_input_tokens": 0
   },
   "cost_usd": 0.6453
+ },
+ {
+  "run": 1,
+  "label": "final pass, Jan 13 sign date",
+  "requests": 63,
+  "usage": {
+   "input_tokens": 25385,
+   "output_tokens": 53547,
+   "cache_read_input_tokens": 43710,
+   "cache_creation_input_tokens": 705
+  },
+  "cost_usd": 0.5924
+ },
+ {
+  "run": 2,
+  "label": "final pass, Jan 13 sign date",
+  "requests": 63,
+  "usage": {
+   "input_tokens": 25385,
+   "output_tokens": 54654,
+   "cache_read_input_tokens": 44415,
+   "cache_creation_input_tokens": 0
+  },
+  "cost_usd": 0.6018
+ },
+ {
+  "run": 3,
+  "label": "final pass, Jan 13 sign date",
+  "requests": 63,
+  "usage": {
+   "input_tokens": 25385,
+   "output_tokens": 55011,
+   "cache_read_input_tokens": 44415,
+   "cache_creation_input_tokens": 0
+  },
+  "cost_usd": 0.6053
  }
 ]

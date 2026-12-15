@@ -1,0 +1,1084 @@
+{
+ "kickoff-047139": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send EMR access for our team by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for both groups."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us for Little River Memorial Hospital Home Health. We're glad to be working with your team and will keep this rollout simple.\n\nOur kickoff call is on January 15. We'll walk through the plan and answer your questions.\n\nTo keep us on schedule, we need two things from you:\n1. Please send EMR access for our team by January 21.\n2. Please send your clinician roster by January 21.\n\nTraining is scheduled for January 22, with a session for nurses and a session for therapists. Please confirm that January 22 works for both groups.\n\nGo-live is set for January 28.\n\nLooking forward to the call.\n\n[Implementation lead]",
+  "subject": "Welcome aboard: kickoff on January 15 for Little River Memorial Hospital Home Health"
+ },
+ "kickoff-047818": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send EMR access for our team by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for training, with one session for nurses and one for therapists."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. We are glad to be working with Kindred at Home and are ready to get your rollout started.\n\nOur kickoff call is set for January 15. Here is what comes next:\n\n1. Please send EMR access for our team by January 21.\n2. Please send your clinician roster by January 21.\n3. Please confirm that January 22 works for training, with one session for nurses and one for therapists.\n\nGo-live is planned for January 28.\n\nOn the call, we would like to confirm that your agency does not offer speech therapy, so those note types can be left out of training.\n\nIf anything comes up before then, just reply to this email.\n\nThanks,\n[Implementation lead]",
+  "subject": "Kindred at Home kickoff: call on January 15"
+ },
+ "kickoff-059167": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send EMR access for our implementation team by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for both groups."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. We are glad to be working with Accu-Rite Health Services in Glendora, CA, and we will keep this rollout as simple as we can.\n\nOur kickoff call is on January 15.\n\nBy January 21, we need two things from you:\n1. Please send EMR access for our implementation team by January 21.\n2. Please send your clinician roster by January 21.\n\nTraining is planned for January 22, with one nurse group of 3 clinicians and one therapist group of 2 clinicians. Please confirm that January 22 works for both groups.\n\nGo-live is set for January 28.\n\nOne item to cover on the kickoff call: health information reached the next provider in 16.7% of your transfers against 81.9% nationally, so we would like to show the discharge and transfer notes during training.\n\nThank you,\n[Implementation lead]",
+  "subject": "Accu-Rite Health Services kickoff and next steps"
+ },
+ "kickoff-059402": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send us access to your EMR by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send us your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for training your nurses and therapists."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for signing today. We're glad to be working with A1 Unlimited Home Health Care, and we'll keep this rollout simple.\n\nOur kickoff call is on January 15. Here is what we need from you:\n\n1. Please send us access to your EMR by January 21.\n2. Please send us your clinician roster by January 21.\n3. Please confirm that January 22 works for training your nurses and therapists.\n\nGo-live is set for January 28.\n\nOn the call, I'd also like to hear how referrals reach a nurse today, since care started on time in 67.7% of your admissions in 2025 against 96.6% nationally.\n\nThanks again, and talk soon.\n\n[Implementation lead]",
+  "subject": "Welcome aboard: kickoff call on January 15"
+ },
+ "kickoff-067475": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send us EMR access by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please also send your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for training both groups."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us, and congratulations on signing today. We are glad to be working with Ahc Home Health of Colorado and look forward to getting your team up and running.\n\nHere is the plan:\n1. Kickoff call: January 15\n2. EMR access and clinician roster due: January 21\n3. Training: January 22, for one nurse group and one therapist group\n4. Go-live: January 28\n\nPlease send us EMR access by January 21.\nPlease also send your clinician roster by January 21.\nPlease confirm that January 22 works for training both groups.\n\nOne item we would like to cover on the kickoff call: health information reached the next provider in 58.7% of transfers against 81.9% nationally, so we plan to show the discharge and transfer notes in training.\n\nIf anything in this schedule needs to change, just reply and we will adjust together. See you on January 15.\n\nBest,\n[Implementation lead]",
+  "subject": "Welcome aboard: kickoff for Ahc Home Health of Colorado"
+ },
+ "kickoff-077260": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send us access to your EMR by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send us your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for training for both your nurses group and your therapists group."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. We are glad to be working with There for You Home Care Services and are ready to get your team started.\n\nOur kickoff call is on January 15. To keep the rollout on track, here is what we need from you:\n\n1. Please send us access to your EMR by January 21.\n2. Please send us your clinician roster by January 21.\n3. Please confirm that January 22 works for training for both your nurses group and your therapists group.\n\nGo-live is set for January 28.\n\nWe will walk through each of these steps together on the kickoff call. In the meantime, just reply to this email with any questions.\n\nWarm regards,\n[Implementation lead]",
+  "subject": "Kickoff for There for You Home Care Services: next steps"
+ },
+ "kickoff-087007": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send us EMR access by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send us your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for training for the nurse group (4 clinicians) and the therapist group (3 clinicians)."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for signing with us today. We're glad to be working with the Amedisys Delaware team in Dover.\n\nOur kickoff call is on January 15. To keep the rollout on track, here is what we need from you:\n\n1. Please send us EMR access by January 21.\n2. Please send us your clinician roster by January 21.\n3. Please confirm that January 22 works for training for the nurse group (4 clinicians) and the therapist group (3 clinicians).\n\nGo-live is set for January 28.\n\nOn the call, we'd also like to cover the following:\n\nHealth information reached the next provider in 41.8% of your transfers, against 81.9% nationally, so we plan to show the discharge and transfer notes in training.\n\nBecause you don't offer speech therapy, we will leave those note types out of training.\n\nThanks again, and we look forward to speaking on January 15.\n\n[Implementation lead]",
+  "subject": "Welcome aboard, Amedisys Delaware: kickoff call on January 15"
+ },
+ "kickoff-107684": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send us EMR access by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please also send your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Could you confirm that January 22 works for both the nurse and therapist training sessions?"
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. The whole team is glad to be working with Centerwell Home Health, and we're ready to get your rollout moving.\n\nHere is the plan:\n\n1. Kickoff call: January 15\n2. EMR access and clinician roster due: January 21\n3. Training: January 22, one session for nurses (5 clinicians) and one for therapists (5 clinicians)\n4. Go-live: January 28\n\nThree things from you will keep us on track. Please send us EMR access by January 21. Please also send your clinician roster by January 21. Could you confirm that January 22 works for both the nurse and therapist training sessions?\n\nIf anything on this schedule looks tight, just let me know and we'll talk it through on the kickoff call.\n\nLooking forward to it.\n\nBest,\n[Implementation lead]",
+  "subject": "Welcome aboard, Centerwell Home Health: kickoff and next steps"
+ },
+ "kickoff-108235": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send EMR access for our team by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for training for both groups: nurses (4 clinicians) and therapists (4 clinicians)."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. We're glad to be working with Better @ Home and look forward to getting your team set up.\n\nOur kickoff call is on January 15. Before then, here is what we need from you:\n\n1. Please send EMR access for our team by January 21.\n2. Please send your clinician roster by January 21.\n3. Please confirm that January 22 works for training for both groups: nurses (4 clinicians) and therapists (4 clinicians).\n\nGo-live is January 28.\n\nOn the kickoff call, we'd also like to cover one item: health information reached the next provider in 45.6% of transfers, against 81.9% nationally, so we plan to show the discharge and transfer notes in training.\n\nLooking forward to talking on January 15.\n\n[Implementation lead]",
+  "subject": "Better @ Home kickoff: next steps toward your January 28 go-live"
+ },
+ "kickoff-109541": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send us EMR access by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send us your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for training for both groups: nurses (4 clinicians) and therapists (4 clinicians)."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. We're glad to be working with #freedom Home Health and look forward to getting your team set up.\n\nOur kickoff call is on January 15.\n\nBefore then, here is what we need from you:\n\n1. Please send us EMR access by January 21.\n2. Please send us your clinician roster by January 21.\n3. Please confirm that January 22 works for training for both groups: nurses (4 clinicians) and therapists (4 clinicians).\n\nGo-live is set for January 28.\n\nOn the call, we'd also like to hear how referrals reach a nurse today, since care started on time in 91.6% of your admissions in 2025 against 96.6% nationally.\n\nThanks again, and talk soon.\n\n[Implementation lead]",
+  "subject": "Welcome aboard, #freedom Home Health: kickoff on January 15"
+ },
+ "kickoff-117126": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send us EMR access for our implementation team by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please also send us your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for your team for training."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us to support Medside Home Health Agency. We are glad to be working with your team and want to make this rollout as smooth as possible.\n\nOur kickoff call is on January 15, where we will walk through the plan together.\n\nAhead of training, we need two things from you by January 21. Please send us EMR access for our implementation team by January 21. Please also send us your clinician roster by January 21.\n\nTraining is scheduled for January 22, with one session for your nurses (2 clinicians) and one for your therapists (2 clinicians). Please confirm that January 22 works for your team for training.\n\nGo-live is set for January 28.\n\nLooking forward to speaking with you on January 15.\n\nBest,\n[Implementation lead]",
+  "subject": "Welcome aboard: Medside Home Health Agency kickoff and next steps"
+ },
+ "kickoff-147029": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send us access to your EMR by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send us your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for both training groups."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us for Mercyhealth at Home. We're glad to be working with your team in Rockford, IL, and we're ready to get started.\n\nOur kickoff call is on January 15.\n\nTwo items will keep us on schedule:\n1. Please send us access to your EMR by January 21.\n2. Please send us your clinician roster by January 21.\n\nTraining is planned for January 22 for your nurses group (3 clinicians) and your therapists group (3 clinicians). Please confirm that January 22 works for both training groups.\n\nGo-live is set for January 28.\n\nThank you, and talk soon on the call.\n\n[Implementation lead]",
+  "subject": "Mercyhealth at Home: kickoff and next steps"
+ },
+ "kickoff-147945": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please give our team access to your EMR by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please also send us your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Could you confirm that January 22 works for both groups?"
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. We're glad to be working with Advanced Healthcare Services and are ready to get your rollout started.\n\nOur kickoff call is on January 15. We'll walk through the plan together and answer any questions.\n\nTo keep us on track, there are a few things we need from you before training. Please give our team access to your EMR by January 21. Please also send us your clinician roster by January 21.\n\nTraining is scheduled for January 22, with one session for your nurses (3 clinicians) and one for your therapists (3 clinicians). Could you confirm that January 22 works for both groups?\n\nGo-live is set for January 28.\n\nThanks again, and we look forward to speaking with you on January 15.\n\nBest,\n[Implementation lead]",
+  "subject": "Welcome aboard: kickoff on January 15 for Advanced Healthcare Services"
+ },
+ "kickoff-148092": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send EMR access for our team by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for both training groups."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. We are glad to be working with Essential Home Healthcare and will keep this rollout as easy as we can for your team.\n\nOur kickoff call is on January 15.\n\nBefore January 21, we need two things from you:\n1. Please send EMR access for our team by January 21.\n2. Please send your clinician roster by January 21.\n\nTraining is planned for January 22, with one session for your nurses and one for your therapists. Please confirm that January 22 works for both training groups.\n\nGo-live is January 28.\n\nOn the kickoff call, we would also like to cover two topics:\n1. In 2025, care started on time in 77.7% of your admissions against 96.6% nationally, so we would like to hear how referrals reach a nurse today.\n2. In 2025, health information reached the next provider in 24.4% of your transfers against 81.9% nationally, so we plan to show the discharge and transfer notes in training.\n\nThank you again, and we look forward to speaking on January 15.\n\n[Implementation lead]",
+  "subject": "Welcome aboard: kickoff on January 15 for Essential Home Healthcare"
+ },
+ "kickoff-148296": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send EMR access for our team by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 and January 25 work for your team."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for signing with us today. We're glad to be working with One Home Health Agency and look forward to getting your clinicians set up.\n\nOur kickoff call is on January 15, where we'll walk through the rollout plan together.\n\nBefore training starts, we need two things from you:\n1. Please send EMR access for our team by January 21.\n2. Please send your clinician roster by January 21.\n\nTraining is scheduled for January 22 and January 25, with separate sessions for nurses and therapists. Please confirm that January 22 and January 25 work for your team.\n\nGo-live is set for January 28.\n\nIf anything here needs adjusting, we can sort it out on the kickoff call.\n\nBest,\n[Implementation lead]",
+  "subject": "One Home Health Agency rollout: kickoff call on January 15"
+ },
+ "kickoff-187084": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send us EMR access for our implementation team by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send us your current clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for both training groups."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. We're glad to be working with Caretenders in Lexington, KY, and we're ready to get started.\n\nOur kickoff call is on January 15.\n\nTo stay on track, we need two things from you by January 21:\n1. Please send us EMR access for our implementation team by January 21.\n2. Please send us your current clinician roster by January 21.\n\nTraining is planned for January 22, with one nurse group of 10 clinicians and one therapist group of 9 clinicians. Please confirm that January 22 works for both training groups.\n\nGo-live is set for January 28.\n\nIf anything comes up before the call, just reply to this email.\n\nBest,\n[Implementation lead]",
+  "subject": "Welcome aboard: Caretenders kickoff on January 15"
+ },
+ "kickoff-197252": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send us EMR access for our team by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send us your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for training your nurses and therapists."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us to support Elara Caring. We're glad to be working with your team in Winnsboro, LA, and we want this rollout to be as smooth as possible for you.\n\nOur kickoff call is on January 15. Here is what we need from you before then:\n\n1. Please send us EMR access for our team by January 21.\n2. Please send us your clinician roster by January 21.\n3. Please confirm that January 22 works for training your nurses and therapists.\n\nGo-live is set for January 28.\n\nIf any of these dates need to change, just reply to this email and we'll work it out together on the call.\n\nThank you again,\n[Implementation lead]",
+  "subject": "Welcome to Elara Caring's rollout: kickoff on January 15"
+ },
+ "kickoff-217072": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send us EMR access for our team by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send us your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for training for both groups: nurses (9 clinicians) and therapists (8 clinicians)."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. We are glad to be working with Stella Maris and are ready to get your rollout started.\n\nOur kickoff call is on January 15, where we will walk through the plan together.\n\nTo stay on schedule, there are a few things we need from you:\n\n1. Please send us EMR access for our team by January 21.\n2. Please send us your clinician roster by January 21.\n3. Please confirm that January 22 works for training for both groups: nurses (9 clinicians) and therapists (8 clinicians).\n\nWith those in place, go-live is set for January 28.\n\nIf anything changes on your side, just reply here and we will adjust. Looking forward to talking on January 15.\n\nBest,\n[Implementation lead]",
+  "subject": "Welcome aboard, Stella Maris: kickoff on January 15"
+ },
+ "kickoff-237059": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send us access to your EMR by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send us your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for your team."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. We're glad to be working with Blue Water Home Care & Hospice, and we're ready to get your rollout moving.\n\nOur kickoff call is set for January 15.\n\nTo stay on schedule, here is what we need from you:\n1. Please send us access to your EMR by January 21.\n2. Please send us your clinician roster by January 21.\n\nTraining is scheduled for January 22, with a group for your nurses and a group for your therapists. Please confirm that January 22 works for your team.\n\nGo-live is January 28.\n\nThanks again, and we look forward to talking with you on January 15.\n\n[Implementation lead]",
+  "subject": "Welcome, Blue Water Home Care & Hospice: kickoff call on January 15"
+ },
+ "kickoff-247087": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send us EMR access by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send us your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for training your nurses and therapists."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. The whole team is glad to be working with Presbyterian Homes Home Care, and we are ready to get your rollout moving.\n\nHere is the plan:\n\n1. Kickoff call: January 15\n2. EMR access and clinician roster due: January 21\n3. Training: January 22, covering your nurses (6 clinicians) and your therapists (5 clinicians)\n4. Go-live: January 28\n\nTo stay on schedule, I have three requests.\n\nPlease send us EMR access by January 21.\n\nPlease send us your clinician roster by January 21.\n\nPlease confirm that January 22 works for training your nurses and therapists.\n\nIf anything about these dates looks tight, tell me and we will work through it together on the kickoff call.\n\nLooking forward to talking on January 15.\n\nBest,\n[Implementation lead]",
+  "subject": "Welcome aboard, Presbyterian Homes Home Care: kickoff and next steps"
+ },
+ "kickoff-267576": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send us EMR access by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please also send your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Could you confirm that January 22 works for both groups?"
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for signing with us today. We're glad to be working with Integrity Home Care + Hospice and look forward to getting your team up and running.\n\nOur kickoff call is on January 15. Here is what we need from you and what comes next:\n\n1. Please send us EMR access by January 21.\n2. Please also send your clinician roster by January 21.\n3. Training is planned for January 22, with one session for your 8 nurses and one for your 8 therapists. Could you confirm that January 22 works for both groups?\n4. Go-live is set for January 28.\n\nIf anything here needs adjusting, just reply and we'll work it out together on the call.\n\nBest,\n[Implementation lead]",
+  "subject": "Welcome aboard: kickoff on January 15 for Integrity Home Care + Hospice"
+ },
+ "kickoff-277090": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send us EMR access by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send us your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for training, with one nurse group of 5 clinicians and one therapist group of 4 clinicians."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. We're glad to be working with Benefis Community Care in Great Falls, and we're ready to get started.\n\nOur kickoff call is on January 15.\n\nTo keep the rollout on track, we need a few things from you:\n\n1. Please send us EMR access by January 21.\n2. Please send us your clinician roster by January 21.\n3. Please confirm that January 22 works for training, with one nurse group of 5 clinicians and one therapist group of 4 clinicians.\n\nAfter training, go-live is set for January 28.\n\nIf anything here needs to change, just reply and we'll adjust.\n\nThanks,\n[Implementation lead]",
+  "subject": "Welcome aboard: kickoff on January 15 and next steps for Benefis Community Care"
+ },
+ "kickoff-297211": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send EMR access for our team by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for training, with one group of 3 nurses and one group of 3 therapists."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for signing with us today. We're glad to be working with New Horizon Home Care and look forward to getting your team up and running.\n\nOur kickoff call is on January 15. Before then, or by January 21 at the latest, we need three things from you:\n\n1. Please send EMR access for our team by January 21.\n2. Please send your clinician roster by January 21.\n3. Please confirm that January 22 works for training, with one group of 3 nurses and one group of 3 therapists.\n\nGo-live is set for January 28.\n\nOn the kickoff call, we'd also like to cover a few things. Care started on time in 90.8% of your admissions in 2025, against 96.6% nationally, so we'd like to hear how referrals reach a nurse today. Health information reached the next provider in 67.7% of your transfers, against 81.9% nationally, so we plan to show the discharge and transfer notes in training. Since you don't offer speech therapy, we'll leave those note types out of training.\n\nTalk soon,\n[Implementation lead]",
+  "subject": "New Horizon Home Care rollout: kickoff call on January 15"
+ },
+ "kickoff-297241": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send us EMR access by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please also send your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for your team."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us to support Nurses Care Home Health. We're glad to be working with your team and want to make this rollout as easy as possible for you.\n\nOur kickoff call is on January 15. Here is what we need from you and what is planned:\n\n1. Please send us EMR access by January 21.\n2. Please also send your clinician roster by January 21.\n3. Training is scheduled for January 22, with one session for nurses and one for therapists. Please confirm that January 22 works for your team.\n4. Go-live is set for January 28.\n\nOn the call, we'd also like to hear how new referrals reach a nurse today.\n\nIf anything comes up before then, just reply to this email.\n\nThanks,\n[Implementation lead]",
+  "subject": "Welcome aboard: kickoff call on January 15 for Nurses Care Home Health"
+ },
+ "kickoff-317075": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send EMR access for our team by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please also send your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that these training dates work for your nurses and therapists."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. We're glad to be working with Hackensack Meridian at Home Ocean County, and here is the plan to get your team live.\n\nOur kickoff call is on January 15.\n\nBefore training, we need two things from you. Please send EMR access for our team by January 21. Please also send your clinician roster by January 21.\n\nTraining is scheduled for January 22, January 25 and January 26. Please confirm that these training dates work for your nurses and therapists.\n\nGo-live is January 28.\n\nOn the kickoff call, we'd like to cover two topics:\n1. How referrals reach a nurse today, since care started on time in 87.3% of admissions in 2025 compared with 96.6% nationally.\n2. Naming one super user per 10 clinicians, since about 44 will chart, so questions stay inside the agency.\n\nThanks again. We're looking forward to the call.\n\n[Implementation lead]",
+  "subject": "Welcome aboard: kickoff call on January 15"
+ },
+ "kickoff-317089": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send EMR access for our team by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that the training dates of January 22, January 25 and January 26 work for your team."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. We are glad to be working with Bayada at Inspira, Home Health and Hospice, and we are ready to get started.\n\nOur kickoff call is on January 15. Before then, here is what we need from you:\n\n1. Please send EMR access for our team by January 21.\n2. Please send your clinician roster by January 21.\n3. Please confirm that the training dates of January 22, January 25 and January 26 work for your team.\n\nGo-live is January 28.\n\nWe would also like to cover two items on the kickoff call:\n\n1. Health information reached the next provider in 67.9% of transfers, against 81.9% nationally, so we plan to walk through discharge and transfer notes in training.\n2. About 54 clinicians will chart, so we suggest naming one super user per 10 clinicians to keep questions inside the agency.\n\nLooking forward to the call.\n\n[Implementation lead]",
+  "subject": "Welcome aboard: kickoff call on January 15"
+ },
+ "kickoff-347028": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Could you please set up EMR access for our team by January 21?"
+   },
+   {
+    "id": "roster",
+    "sentence": "Could you also send us your clinician roster by January 21?"
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for training for both your nurses and your therapists."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for signing on with us today. We're glad to be working with Pardee Home Care and look forward to getting your team up and running.\n\nHere is the plan:\n1. Kickoff call: January 15\n2. EMR access and clinician roster due: January 21\n3. Training: January 22, with one group for nurses and one for therapists\n4. Go-live: January 28\n\nA few things we need from you:\n\nCould you please set up EMR access for our team by January 21?\n\nCould you also send us your clinician roster by January 21?\n\nPlease confirm that January 22 works for training for both your nurses and your therapists.\n\nOn the call, we'd also like to hear how referrals reach a nurse today, since care started on time in 91.0% of your admissions in 2025 against 96.6% nationally.\n\nTalk soon on January 15.\n\n[Implementation lead]",
+  "subject": "Welcome to Pardee Home Care's rollout: kickoff on January 15"
+ },
+ "kickoff-347036": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please set up EMR access for our team by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send us your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for both training sessions."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. We're glad to be working with Bayada Home Health Care and look forward to getting your team up and running.\n\nHere is the plan:\n\n1. Kickoff call: January 15\n2. EMR access and clinician roster due: January 21\n3. Training: January 22, one session for nurses and one for therapists\n4. Go-live: January 28\n\nTo stay on track, I have three requests.\n\nPlease set up EMR access for our team by January 21.\n\nPlease send us your clinician roster by January 21.\n\nPlease confirm that January 22 works for both training sessions.\n\nIf anything in this schedule doesn't work for your team, let me know and we'll adjust it together on the kickoff call.\n\nThank you again. We're excited to get started.\n\nBest,\n[Implementation lead]",
+  "subject": "Welcome aboard, Bayada Home Health Care: kickoff on January 15"
+ },
+ "kickoff-347099": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send us EMR access by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send us your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for training, with one session for your 5 nurses and one for your 5 therapists."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. We're glad to be working with Amedisys Home Health Care in Gastonia, and we're ready to get started.\n\nOur kickoff call is on January 15. Before then, here is what we need from you:\n\n1. Please send us EMR access by January 21.\n2. Please send us your clinician roster by January 21.\n3. Please confirm that January 22 works for training, with one session for your 5 nurses and one for your 5 therapists.\n\nGo-live is set for January 28.\n\nOne item to cover on the kickoff call: health information reached the next provider in 56.1% of your transfers against 81.9% nationally, so we plan to walk through the discharge and transfer notes during training.\n\nIf anything on this timeline won't work for your team, just reply and we'll adjust together.\n\nLooking forward to the call,\n[Implementation lead]",
+  "subject": "Welcome aboard: kickoff on January 15 and next steps for Amedisys Home Health Care"
+ },
+ "kickoff-347112": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send EMR access for our team by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Could you confirm that January 22 works for both groups?"
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. We're glad to be working with Atrium Health at Home Charlotte, and here is what the next few weeks look like.\n\nOur kickoff call is on January 15.\n\nTo keep training on schedule, we need two things:\n1. Please send EMR access for our team by January 21.\n2. Please send your clinician roster by January 21.\n\nTraining is planned for January 22, with one session for your 7 nurses and one for your 6 therapists. Could you confirm that January 22 works for both groups?\n\nGo-live is set for January 28.\n\nOn the kickoff call, we'd also like to hear how referrals reach a nurse today.\n\nLooking forward to working together,\n[Implementation lead]",
+  "subject": "Welcome aboard, Atrium Health at Home Charlotte: kickoff call on January 15"
+ },
+ "kickoff-377633": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send us EMR access for our team by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send us your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for training, with one session for nurses and one for therapists."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. We're glad to be working with Enhabit Home Health of Southeast Oklahoma, and we're ready to get started.\n\nOur kickoff call is on January 15. To keep the rollout on track, here is what we need from you:\n\n1. Please send us EMR access for our team by January 21.\n2. Please send us your clinician roster by January 21.\n3. Please confirm that January 22 works for training, with one session for nurses and one for therapists.\n\nGo-live is set for January 28.\n\nOne item to cover on the call: since your agency does not offer occupational therapy, we plan to leave those note types out of training.\n\nLooking forward to talking with you on January 15.\n\nBest,\n[Implementation lead]",
+  "subject": "Welcome aboard: kickoff call on January 15"
+ },
+ "kickoff-387075": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send EMR access for our team by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please also send your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Training for your nurses and therapists is scheduled for January 22, so please confirm that this date works for your team."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. We're glad to be working with Sky Lakes Home Health and look forward to getting your team up and running.\n\nOur kickoff call is on January 15. Here is what we need from you and what comes next.\n\nPlease send EMR access for our team by January 21. Please also send your clinician roster by January 21. Training for your nurses and therapists is scheduled for January 22, so please confirm that this date works for your team. Go-live is set for January 28.\n\nOn the kickoff call, we would also like to cover:\n1. How referrals reach a nurse today, from the moment they come in to the first visit.\n2. Since Sky Lakes Home Health does not offer occupational or speech therapy, we plan to leave those note types out of training.\n\nThanks again, and talk soon.\n\n[Implementation lead]",
+  "subject": "Sky Lakes Home Health rollout: kickoff call on January 15"
+ },
+ "kickoff-387098": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send us access to your EMR by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send us your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that the training dates of January 22 and January 25 work for your nurses and therapists."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us for Accentcare Home Health of Rogue Valley. We're glad to be working with your team in Medford and want to make this rollout as smooth as possible.\n\nOur kickoff call is on January 15. Here is what we need from you to stay on schedule:\n\n1. Please send us access to your EMR by January 21.\n2. Please send us your clinician roster by January 21.\n3. Please confirm that the training dates of January 22 and January 25 work for your nurses and therapists.\n\nGo-live is set for January 28.\n\nIf any part of this timeline looks tight for your team, let us know and we can talk it through on the kickoff call.\n\nWarm regards,\n[Implementation lead]",
+  "subject": "Welcome aboard: kickoff call on January 15"
+ },
+ "kickoff-398067": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please set up EMR access for our team by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send us your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for training for both groups: nurses (4 clinicians) and therapists (4 clinicians)."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. We are glad to be working with Aveanna Home Health and ready to get your rollout started.\n\nOur kickoff call is set for January 15. Before and after that call, here is what we need from you:\n\n1. Please set up EMR access for our team by January 21.\n2. Please send us your clinician roster by January 21.\n3. Please confirm that January 22 works for training for both groups: nurses (4 clinicians) and therapists (4 clinicians).\n\nWith those in place, go-live is planned for January 28.\n\nWe will walk through all of this on the kickoff call, so bring any questions you have. Reply here if anything comes up before then.\n\nThank you again,\n[Implementation lead]",
+  "subject": "Welcome aboard: Aveanna Home Health kickoff and next steps"
+ },
+ "kickoff-398270": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "To stay on track, please send us EMR access by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please also send your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Could you confirm that January 22 works for both training sessions?"
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. We are glad to be working with Homeland Homehealth and are ready to get your rollout started.\n\nHere is the plan:\n\n1. Kickoff call: January 15\n2. EMR access and clinician roster due: January 21\n3. Training: January 22, with one session for your 3 nurses and one for your 3 therapists\n4. Go-live: January 28\n\nTo stay on track, please send us EMR access by January 21. Please also send your clinician roster by January 21. Could you confirm that January 22 works for both training sessions?\n\nWe will walk through each step together on the kickoff call. If anything comes up before then, just reply to this email.\n\nThank you again, and we look forward to speaking on January 15.\n\nBest regards,\n[Implementation lead]",
+  "subject": "Welcome aboard, Homeland Homehealth: kickoff on January 15"
+ },
+ "kickoff-417049": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send us EMR access by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please also send your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Could you confirm that January 22 works for training?"
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. We're glad to be working with Concord Health Services and look forward to getting your team up and running.\n\nHere is what comes next:\n\n1. Kickoff call: January 15. We'll walk through the rollout plan and answer your questions.\n2. Please send us EMR access by January 21.\n3. Please also send your clinician roster by January 21.\n4. Training: January 22, with one session for nurses (6 clinicians) and one for therapists (6 clinicians). Could you confirm that January 22 works for training?\n5. Go-live: January 28.\n\nIf anything on this list is unclear or a date looks tight, just reply here and we'll sort it out before the call.\n\nTalk soon,\n[Implementation lead]",
+  "subject": "Welcome aboard, Concord Health Services: kickoff on January 15"
+ },
+ "kickoff-427129": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send EMR access for our team by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for training."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us for Pruitthealth Home Health-Florence. We're glad to be working with your team in Florence, SC, and we're ready to get started.\n\nOur kickoff call is on January 15. Here is what we need from you and what comes next:\n\n1. Please send EMR access for our team by January 21.\n2. Please send your clinician roster by January 21.\n3. Please confirm that January 22 works for training. We have planned one nurse group and one therapist group, with 4 clinicians in each.\n\nGo-live is set for January 28.\n\nIf anything above doesn't fit your schedule, let me know and we'll sort it out on the kickoff call.\n\nThank you,\n[Implementation lead]",
+  "subject": "Welcome aboard: kickoff on January 15 for Pruitthealth Home Health-Florence"
+ },
+ "kickoff-447585": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send us access to your EMR by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send us your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for both training groups."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. We're glad to be working with Adoration Home Health and look forward to getting your team started.\n\nOur kickoff call is on January 15. We'll walk through the rollout plan together and answer any questions.\n\nTo keep things on schedule, we need two things by January 21:\n1. Please send us access to your EMR by January 21.\n2. Please send us your clinician roster by January 21.\n\nTraining is planned for January 22, with one session for nurses and one for therapists. Please confirm that January 22 works for both training groups.\n\nGo-live is set for January 28.\n\nThanks again, and talk soon on January 15.\n\n[Implementation lead]",
+  "subject": "Welcome aboard, Adoration Home Health: kickoff on January 15"
+ },
+ "kickoff-453140": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send us EMR access by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send us your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for training."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us to support Cloudview Healthcare. We're glad to be working with your team in El Paso and are ready to get started.\n\nOur kickoff call is on January 15. Before then, here is what we need from you and what comes next:\n\n1. Please send us EMR access by January 21.\n2. Please send us your clinician roster by January 21.\n3. Please confirm that January 22 works for training. We have planned one session for your nurses (2 clinicians) and one for your therapists (1 clinician).\n\nGo-live is set for January 28.\n\nIf anything comes up before the call, just reply to this email.\n\nBest,\n[Implementation lead]",
+  "subject": "Welcome aboard, Cloudview Healthcare: kickoff on January 15"
+ },
+ "kickoff-457893": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Could you please arrange EMR access for our team by January 21?"
+   },
+   {
+    "id": "roster",
+    "sentence": "Could you please send us your clinician roster by January 21?"
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Could you please confirm that January 22 and January 25 work for your team?"
+   }
+  ],
+  "body": "[Administrator name],\n\nThank you for choosing us. We're glad to be working with Renew Home Health and look forward to getting your clinicians started.\n\nOur kickoff call is on January 15. We'll walk through the full rollout plan and answer any questions your team has.\n\nTo stay on schedule, we need two things by January 21:\n1. Could you please arrange EMR access for our team by January 21?\n2. Could you please send us your clinician roster by January 21?\n\nTraining is planned for January 22 and January 25, covering two groups of nurses and two groups of therapists. Could you please confirm that January 22 and January 25 work for your team?\n\nGo-live is set for January 28.\n\nLooking forward to speaking with you on January 15.\n\n[Implementation lead]",
+  "subject": "Welcome aboard, Renew Home Health: kickoff on January 15"
+ },
+ "kickoff-467231": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send us EMR access by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send us your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for training."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. We are glad to be working with Symbii Home Health and look forward to getting your team up and running.\n\nOur kickoff call is on January 15.\n\nAhead of training, we need two things from you by January 21:\n\n1. Please send us EMR access by January 21.\n2. Please send us your clinician roster by January 21.\n\nTraining is planned for January 22, with one session for your nurses and one for your therapists. Please confirm that January 22 works for training.\n\nGo-live is set for January 28.\n\nIf anything here needs to change, just reply and we will sort it out together on the kickoff call.\n\nBest,\n[Implementation lead]",
+  "subject": "Welcome aboard: Symbii Home Health kickoff and next steps"
+ },
+ "kickoff-497617": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send EMR access for our implementation team by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for both training groups."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. We are glad to be working with Generations Home Health and look forward to getting your team up and running.\n\nOur kickoff call is on January 15. We will walk through the rollout plan and answer any questions you have.\n\nTo keep things on schedule, we need two things by January 21:\n1. Please send EMR access for our implementation team by January 21.\n2. Please send your clinician roster by January 21.\n\nTraining is planned for January 22 for your nurses group (3 clinicians) and your therapists group (3 clinicians). Please confirm that January 22 works for both training groups.\n\nGo-live is set for January 28.\n\nThank you again. Talk soon on January 15.\n\nBest,\n[Implementation lead]",
+  "subject": "Generations Home Health: kickoff on January 15"
+ },
+ "kickoff-507101": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please set up EMR access for our team by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please also send us your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Could you confirm that January 22 works for both the nurse and therapist groups?"
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us to support Puget Sound Home Health. We're glad to be working with your team in Tacoma and look forward to getting started.\n\nOur kickoff call is on January 15, where we'll walk through the rollout plan together.\n\nBefore training, we need two things from you. Please set up EMR access for our team by January 21. Please also send us your clinician roster by January 21.\n\nTraining is scheduled for January 22, with a session for your nurses (7 clinicians) and a session for your therapists (6 clinicians). Could you confirm that January 22 works for both the nurse and therapist groups?\n\nGo-live is set for January 28.\n\nIf anything comes up before the call, just reply to this email.\n\nBest,\n[Implementation lead]",
+  "subject": "Welcome aboard, Puget Sound Home Health: kickoff and next steps"
+ },
+ "kickoff-517054": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please set up EMR access for our team by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send us your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for both training groups."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. We're glad to be working with Adoration Home Health and are ready to get your rollout started.\n\nOur kickoff call is on January 15.\n\nBy January 21, we need two things from you:\n1. Please set up EMR access for our team by January 21.\n2. Please send us your clinician roster by January 21.\n\nTraining is scheduled for January 22, with one session for your 6 nurses and one session for your 5 therapists. Please confirm that January 22 works for both training groups.\n\nGo-live is set for January 28.\n\nIf anything comes up before the call, just reply here.\n\nBest,\n[Implementation lead]",
+  "subject": "Adoration Home Health kickoff: next steps and key dates"
+ },
+ "kickoff-527158": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send us access to your EMR by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send us your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for training your nurses and therapists."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us for Marshfield Medical Center-Rice Lake. We're glad to be working with your team, and we'll keep this rollout as simple as we can.\n\nOur kickoff call is on January 15, where we'll walk through the plan together and answer your questions.\n\nTo stay on schedule, we need a few things from you:\n\nPlease send us access to your EMR by January 21.\nPlease send us your clinician roster by January 21.\nPlease confirm that January 22 works for training your nurses and therapists.\n\nWith those in place, we're set to go live on January 28.\n\nIf anything comes up before the call, just reply to this email.\n\nBest,\n[Implementation lead]",
+  "subject": "Welcome aboard: Marshfield Medical Center-Rice Lake kickoff on January 15"
+ },
+ "kickoff-559147": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send us EMR access by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send us your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for training for both your nurses and your therapists."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. We're glad to be working with New Era Home Health Care and are ready to get your rollout started.\n\nOur kickoff call is on January 15.\n\nHere is what we need from you:\n1. Please send us EMR access by January 21.\n2. Please send us your clinician roster by January 21.\n3. Please confirm that January 22 works for training for both your nurses and your therapists.\n\nGo-live is set for January 28.\n\nOn the call, we'd also like to hear how referrals reach a nurse today, since care started on time in 87.6% of your admissions in 2025, against 96.6% nationally.\n\nLooking forward to talking on January 15.\n\nThank you,\n[Implementation lead]",
+  "subject": "Welcome to your rollout: kickoff call on January 15"
+ },
+ "kickoff-559521": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send us EMR access for our team by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send us your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for both groups."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. We are glad to be working with Warmful Love Home Health and are ready to get your rollout moving.\n\nOur kickoff call is on January 15. On that call we will walk through the rollout plan and answer your team's questions.\n\nTo keep us on schedule, we need two things from you by January 21:\n1. Please send us EMR access for our team by January 21.\n2. Please send us your clinician roster by January 21.\n\nTraining is set for January 22, with a session for your nurses and a session for your therapists. Please confirm that January 22 works for both groups.\n\nGo-live is planned for January 28.\n\nThank you again. We look forward to speaking with you on January 15.\n\n[Implementation lead]",
+  "subject": "Welcome, Warmful Love Home Health: kickoff call on January 15"
+ },
+ "kickoff-677457": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please grant our implementation team access to your EMR by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send us your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for both training groups."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. We are glad to be working with Choice Health at Home and look forward to getting your team up and running.\n\nOur kickoff call is on January 15. We will walk through the rollout plan and answer your questions.\n\nTo keep things on schedule, we need two items from you before training.\nPlease grant our implementation team access to your EMR by January 21.\nPlease send us your clinician roster by January 21.\n\nTraining is planned for January 22, with one nurse group of 3 clinicians and one therapist group of 2 clinicians. Please confirm that January 22 works for both training groups.\n\nGo-live is set for January 28.\n\nIf anything comes up before the call, just reply to this email.\n\nThank you,\n[Implementation lead]",
+  "subject": "Choice Health at Home kickoff: next steps and key dates"
+ },
+ "kickoff-683170": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send us EMR access by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please also send your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for both groups."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. We're glad to be working with Best Care Home Health, and we're ready to get started.\n\nOur kickoff call is on January 15. Here is what we need from you and the dates we have planned:\n\n1. Please send us EMR access by January 21.\n2. Please also send your clinician roster by January 21.\n3. Training is set for January 22 for your nurses (3 clinicians) and your therapists (3 clinicians). Please confirm that January 22 works for both groups.\n4. Go-live is January 28.\n\nIf any of these dates need to change, just reply and we can work it out before or during the kickoff call.\n\nThanks,\n[Implementation lead]",
+  "subject": "Best Care Home Health kickoff: next steps"
+ },
+ "kickoff-747649": {
+  "asks": [
+   {
+    "id": "emr_access",
+    "sentence": "Please send EMR access for our team by January 21."
+   },
+   {
+    "id": "roster",
+    "sentence": "Please send your clinician roster by January 21."
+   },
+   {
+    "id": "training_dates",
+    "sentence": "Please confirm that January 22 works for training, with a session for your nurses and a session for your therapists."
+   }
+  ],
+  "body": "Hi [Administrator name],\n\nThank you for choosing us. We're glad to be working with Amorican Home Health Services and ready to get your rollout started.\n\nOur kickoff call is on January 15.\n\nBefore then, here is what we need from you:\n\n1. Please send EMR access for our team by January 21.\n2. Please send your clinician roster by January 21.\n3. Please confirm that January 22 works for training, with a session for your nurses and a session for your therapists.\n\nWith those in place, go-live is set for January 28.\n\nOn the call, we'd like to hear how referrals reach a nurse today, since care started on time in 88.3% of your admissions in 2025 against 96.6% nationally.\n\nIf anything above needs to shift, just reply here and we'll work it out together.\n\nTalk soon,\n[Implementation lead]",
+  "subject": "Welcome aboard: kickoff on January 15 and next steps"
+ },
+ "nudge-059167": {
+  "asks": [
+   {
+    "id": "huddle",
+    "sentence": "Could we hold a 15-minute huddle with your therapists this week to talk through any sticking points?"
+   },
+   {
+    "id": "pairing",
+    "sentence": "Would you also be open to pairing the therapist who has not started with the one who has, so they can learn from a colleague?"
+   }
+  ],
+  "body": "Hi [Director of nursing name],\n\nThank you for all your team has done since Accu-Rite Health Services went live on January 28. Here is a quick look at how your therapists are charting with the AI.\n\nTherapists charted with the AI 1 of 2 in week 1, 1 of 2 in week 2, 1 of 2 in week 3 and 1 of 2 in week 4. Usage is steady but has not grown since go-live.\n\nCould we hold a 15-minute huddle with your therapists this week to talk through any sticking points? Would you also be open to pairing the therapist who has not started with the one who has, so they can learn from a colleague?\n\nI am happy to join the huddle or help set up the pairing.\n\nThanks,\n[Implementation lead]",
+  "subject": "Therapist charting with the AI since the January 28 go-live"
+ },
+ "nudge-059402": {
+  "asks": [
+   {
+    "id": "huddle",
+    "sentence": "Could you set up a 15-minute huddle with your therapists this week so we can hear what is getting in the way?"
+   },
+   {
+    "id": "pairing",
+    "sentence": "I'd also suggest pairing the therapist who has not started with the one who has, so they can work through a visit note together."
+   }
+  ],
+  "body": "Hi [Director of nursing name],\n\nHere is a quick update on charting with the AI at A1 Unlimited Home Health Care since go-live on January 28. Your therapists have held at 1 of 2 every week: 1 of 2 in week 1, 1 of 2 in week 2, 1 of 2 in week 3 and 1 of 2 in week 4.\n\nCould you set up a 15-minute huddle with your therapists this week so we can hear what is getting in the way? I'd also suggest pairing the therapist who has not started with the one who has, so they can work through a visit note together.\n\nI'm glad to join the huddle or help however is useful.\n\nThanks,\n[Implementation lead]",
+  "subject": "Therapist charting with the AI since go-live"
+ },
+ "nudge-077260": {
+  "asks": [
+   {
+    "id": "huddle",
+    "sentence": "Could you set up a 15-minute huddle with your nurses this week so we can hear what is getting in the way?"
+   },
+   {
+    "id": "pairing",
+    "sentence": "Would you be open to pairing the nurse who has not started with the nurse who is already charting with the AI?"
+   }
+  ],
+  "body": "Hi [Director of nursing name],\n\nThank you for everything your team at There for You Home Care Services has put into the rollout since go-live on January 28.\n\nHere is where nurse charting with the AI stands. In each of weeks 1 through 4, 1 of 2 nurses charted with it. The number has held steady rather than grown, so a small nudge may help.\n\nTwo suggestions:\n1. Could you set up a 15-minute huddle with your nurses this week so we can hear what is getting in the way?\n2. Would you be open to pairing the nurse who has not started with the nurse who is already charting with the AI?\n\nI am happy to join the huddle or help plan the pairing.\n\nBest,\n[Implementation lead]",
+  "subject": "Nurse charting with the AI since January 28"
+ },
+ "nudge-117126": {
+  "asks": [
+   {
+    "id": "huddle",
+    "sentence": "Could we set up a 15-minute huddle with the therapists this week to talk through what is getting in the way?"
+   },
+   {
+    "id": "pairing",
+    "sentence": "Would you be open to pairing the therapist who has not started with the one who has, so they can walk through a visit note together?"
+   }
+  ],
+  "body": "Hi [Director of nursing name],\n\nThank you for all the work your team at Medside Home Health Agency has put into the rollout since go-live on January 28.\n\nI wanted to share where the therapists are with charting in the AI. Here are the weekly counts:\nWeek 1: 1 of 2 therapists charted\nWeek 2: 1 of 2\nWeek 3: 1 of 2\nWeek 4: 1 of 2\n\nThe numbers have held steady, so the therapist who has not started yet may just need a nudge and some hands-on help.\n\nCould we set up a 15-minute huddle with the therapists this week to talk through what is getting in the way? Would you be open to pairing the therapist who has not started with the one who has, so they can walk through a visit note together?\n\nThanks,\n[Implementation lead]",
+  "subject": "Therapist charting at Medside Home Health Agency"
+ },
+ "nudge-267576": {
+  "asks": [
+   {
+    "id": "huddle",
+    "sentence": "Could we hold a 15-minute huddle with the therapists this week to hear what is getting in the way?"
+   },
+   {
+    "id": "pairing",
+    "sentence": "Could we also pair each therapist who has not started with one who has, so they can work through a note together?"
+   }
+  ],
+  "body": "Hi [Director of nursing name],\n\nHere's a quick look at charting with the AI at Integrity Home Care + Hospice since go-live on January 28. Therapist use has been slipping. 5 of 8 therapists charted with it in the first week, 4 of 8 in the second, 4 of 8 in the third and 3 of 8 in the fourth.\n\nTwo small steps could help. Could we hold a 15-minute huddle with the therapists this week to hear what is getting in the way? Could we also pair each therapist who has not started with one who has, so they can work through a note together?\n\nI'm happy to run the huddle or join yours, whichever is easier for you.\n\nThanks,\n[Implementation lead]",
+  "subject": "Therapist charting at Integrity Home Care + Hospice since go-live"
+ },
+ "nudge-277090": {
+  "asks": [
+   {
+    "id": "huddle",
+    "sentence": "Could you set up a 15-minute huddle with the therapists this week so we can hear what is getting in the way?"
+   },
+   {
+    "id": "pairing",
+    "sentence": "Would you be open to pairing each therapist who has not started with one who has, so they can see it used on a real visit?"
+   }
+  ],
+  "body": "Hi [Director of nursing name],\n\nHere is a quick update on AI charting at Benefis Community Care since go-live on January 28. Among therapists, 2 of 4 charted with the AI in week 1, and it has held at 2 of 4 in weeks 2, 3 and 4. The others have not started yet, so this looks like a getting-started hurdle.\n\nA couple of ideas:\n1. Could you set up a 15-minute huddle with the therapists this week so we can hear what is getting in the way?\n2. Would you be open to pairing each therapist who has not started with one who has, so they can see it used on a real visit?\n\nI am happy to join the huddle or help set up the pairs.\n\nThanks,\n[Implementation lead]",
+  "subject": "Therapist AI charting at Benefis Community Care"
+ },
+ "nudge-317075": {
+  "asks": [
+   {
+    "id": "huddle",
+    "sentence": "Could we hold a 15-minute huddle with the nurses this week to answer questions and walk through a visit together?"
+   },
+   {
+    "id": "pairing",
+    "sentence": "Would you be open to pairing each nurse who has not started with a colleague who is already charting with the AI?"
+   }
+  ],
+  "body": "Hi [Director of nursing name],\n\nThank you for all your team has done since go-live on January 28. Here is how many of your nurses have charted with the AI each week:\n\nWeek 1: 13 of 23\nWeek 2: 12 of 23\nWeek 3: 12 of 23\nWeek 4: 11 of 23\n\nUse has slipped a little, and some nurses have not started yet. Two ideas that could help:\n\nCould we hold a 15-minute huddle with the nurses this week to answer questions and walk through a visit together? Would you be open to pairing each nurse who has not started with a colleague who is already charting with the AI?\n\nI am glad to lead the huddle or help set up the pairs, whichever is easier for you.\n\nBest,\n[Implementation lead]",
+  "subject": "Nurse charting with the AI at Hackensack Meridian at Home Ocean County"
+ },
+ "nudge-387075": {
+  "asks": [
+   {
+    "id": "huddle",
+    "sentence": "Could you hold a 15-minute huddle with the therapists this week to help keep that going?"
+   },
+   {
+    "id": "pairing",
+    "sentence": "Would you also be open to pairing the therapist who started in week 4 with the one who has charted since week 1 for a few upcoming visits?"
+   }
+  ],
+  "body": "Hi [Director of nursing name],\n\nHere is a quick update on how the therapists at Sky Lakes Home Health have been charting with the AI since go-live on January 28.\n\nIn weeks 1, 2 and 3, 1 of 2 therapists charted with it each week. In week 4, that rose to 2 of 2, so both therapists are now using it.\n\nCould you hold a 15-minute huddle with the therapists this week to help keep that going? It is a good chance to hear what slowed the start and what is working now.\n\nWould you also be open to pairing the therapist who started in week 4 with the one who has charted since week 1 for a few upcoming visits? That gives the newer user someone close by for questions.\n\nThanks,\n[Implementation lead]",
+  "subject": "Therapist charting at Sky Lakes Home Health since go-live"
+ },
+ "nudge-447585": {
+  "asks": [
+   {
+    "id": "huddle",
+    "sentence": "Could you set up a 15-minute huddle with the therapists this week so we can hear what is getting in the way?"
+   },
+   {
+    "id": "pairing",
+    "sentence": "Would you be open to pairing the therapist who has not started with the one who has for a few visits?"
+   }
+  ],
+  "body": "Hi [Director of nursing name],\n\nA quick update on charting with the AI at Adoration Home Health since go-live on January 28. Your therapists have been steady but stalled: 1 of 2 charted with the AI in week 1, 1 of 2 in week 2, 1 of 2 in week 3 and 1 of 2 in week 4.\n\nTwo small steps could help:\n\n1. Could you set up a 15-minute huddle with the therapists this week so we can hear what is getting in the way?\n2. Would you be open to pairing the therapist who has not started with the one who has for a few visits?\n\nI am happy to join the huddle or help plan the pairing, whichever is most useful.\n\nThanks,\n[Implementation lead]",
+  "subject": "Therapist charting with the AI at Adoration Home Health"
+ },
+ "nudge-457893": {
+  "asks": [
+   {
+    "id": "huddle",
+    "sentence": "Could you hold a 15-minute huddle with the nurses this week so we can hear what is getting in the way?"
+   },
+   {
+    "id": "pairing",
+    "sentence": "Would you be open to pairing each nurse who is not charting with the AI yet with a nurse who is?"
+   }
+  ],
+  "body": "Hi [Director of nursing name],\n\nThank you for all your team's work since go-live on January 28. Here is how nurse charting with the AI has trended at Renew Home Health:\n\nWeek 1: 11 of 16 nurses\nWeek 2: 10 of 16 nurses\nWeek 3: 8 of 16 nurses\nWeek 4: 7 of 16 nurses\n\nThe number has dipped each week, and this is usually easiest to turn around early. Two ideas:\n\n1. Could you hold a 15-minute huddle with the nurses this week so we can hear what is getting in the way?\n2. Would you be open to pairing each nurse who is not charting with the AI yet with a nurse who is?\n\nI am happy to join the huddle or help set up the pairs. Just let me know what works for you.\n\nThanks,\n[Implementation lead]",
+  "subject": "Nurse charting with the AI at Renew Home Health"
+ },
+ "nudge-517054": {
+  "asks": [
+   {
+    "id": "huddle",
+    "sentence": "Could we hold a 15-minute huddle with the therapists this week to walk through a visit and answer their questions?"
+   },
+   {
+    "id": "pairing",
+    "sentence": "Would you be open to pairing each therapist who has not started with one who has, so they can see it used on a real visit?"
+   }
+  ],
+  "body": "Hi [Director of nursing name],\n\nHere is a quick update on AI charting at Adoration Home Health since go-live on January 28. Your therapists have been slower to start than we hoped. 3 of 5 charted with the AI in week 1, 3 of 5 in week 2, 2 of 5 in week 3, and 2 of 5 in week 4.\n\nI have two ideas to help the rest get started.\n\nCould we hold a 15-minute huddle with the therapists this week to walk through a visit and answer their questions? Would you be open to pairing each therapist who has not started with one who has, so they can see it used on a real visit?\n\nI'm happy to run the huddle or join it, whichever is easiest for your team.\n\nBest,\n[Implementation lead]",
+  "subject": "Therapist charting at Adoration Home Health since go-live"
+ },
+ "nudge-559147": {
+  "asks": [
+   {
+    "id": "huddle",
+    "sentence": "Could we hold a 15-minute huddle with your nurses this week to talk through what is getting in the way?"
+   },
+   {
+    "id": "pairing",
+    "sentence": "Would you be open to pairing the nurse who has stepped back with the nurse who is still charting with the AI, so they can work through a few visits together?"
+   }
+  ],
+  "body": "Hi [Director of nursing name],\n\nHere is how nurse charting with the AI has gone at New Era Home Health Care since go-live on January 28:\n\nWeek 1: 2 of 2 nurses\nWeek 2: 1 of 2 nurses\nWeek 3: 1 of 2 nurses\nWeek 4: 1 of 2 nurses\n\nBoth nurses started in week 1, but one has not charted with the AI since then. That usually means something small is getting in the way, and it is easier to fix now.\n\nCould we hold a 15-minute huddle with your nurses this week to talk through what is getting in the way? Would you be open to pairing the nurse who has stepped back with the nurse who is still charting with the AI, so they can work through a few visits together?\n\nI am happy to join or run the huddle.\n\nThanks,\n[Implementation lead]",
+  "subject": "Nurse charting with the AI at New Era Home Health Care"
+ },
+ "nudge-747649": {
+  "asks": [
+   {
+    "id": "huddle",
+    "sentence": "Could you set up a 15-minute huddle with your nurses this week to talk through what is getting in the way?"
+   },
+   {
+    "id": "pairing",
+    "sentence": "Would you be open to pairing the nurse who has stepped back with the nurse who has been charting with the AI each week?"
+   }
+  ],
+  "body": "Hi [Director of nursing name],\n\nThank you for everything your team has put into the rollout at Amorican Home Health Services since go-live on January 28. I wanted to share where nurse charting with the AI stands. In week 1, 2 of 2 nurses charted with it. In weeks 2, 3 and 4, it was 1 of 2 each week, so one nurse has not picked it back up since the first week.\n\nTwo suggestions:\n1. Could you set up a 15-minute huddle with your nurses this week to talk through what is getting in the way?\n2. Would you be open to pairing the nurse who has stepped back with the nurse who has been charting with the AI each week?\n\nI am happy to join the huddle if that would help.\n\nBest,\n[Implementation lead]",
+  "subject": "Nurse charting with the AI since January 28 go-live"
+ }
+}
