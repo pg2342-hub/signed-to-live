@@ -22,12 +22,65 @@
   "VISITS_PER_PERIOD": 8.4,
   "WEEKS_TRACKED": 4
  },
- "draft_requests": 67,
+ "draft_requests": 256,
  "draft_runs": {
   "1": {
    "drafts": 63,
    "held": [],
    "passed": 63
+  },
+  "2": {
+   "drafts": 63,
+   "held": [],
+   "passed": 63
+  },
+  "3": {
+   "drafts": 63,
+   "held": [
+    {
+     "ccn": "059402",
+     "kind": "kickoff",
+     "problems": [
+      "kickoff item not raised: Care started on time in 67.7% of admissi..."
+     ]
+    },
+    {
+     "ccn": "387075",
+     "kind": "kickoff",
+     "problems": [
+      "kickoff item not raised: Care started on time in 77.9% of admissi..."
+     ]
+    }
+   ],
+   "passed": 61
+  },
+  "4": {
+   "drafts": 63,
+   "held": [
+    {
+     "ccn": "387075",
+     "kind": "kickoff",
+     "problems": [
+      "kickoff item not raised: Care started on time in 77.9% of admissi..."
+     ]
+    },
+    {
+     "ccn": "297211",
+     "kind": "kickoff",
+     "problems": [
+      "kickoff item not raised: Care started on time in 90.8% of admissi...",
+      "kickoff item not raised: Health information reached the next prov..."
+     ]
+    },
+    {
+     "ccn": "317075",
+     "kind": "kickoff",
+     "problems": [
+      "kickoff item not raised: Care started on time in 87.3% of admissi..."
+     ]
+    }
+   ],
+   "passed": 60
   }
  },
  "hubspot_passes": [],
@@ -71,7 +124,7 @@
   "with_timely": 8775
  },
  "signed": "2026-12-16",
- "spend_usd": 0.71,
+ "spend_usd": 2.63,
  "test": [
   {
    "ccn": "453140",

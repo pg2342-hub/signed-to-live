@@ -144,7 +144,8 @@ def _strings(x):
 def _core_name(s):
     """Lower case, no punctuation, no legal suffix: "New Horizon Home Care, LLC" matches "New Horizon Home Care"."""
     words = re.sub(r"[^\w\s]", " ", s).split()
-    return " ".join(w.lower() for w in words if w.upper() not in KEEP_UPPER - {"HH", "HHA", "II", "III"})
+    legal = (KEEP_UPPER - {"HH", "HHA", "II", "III", "USA"}) | {"LTD", "CORP", "CO", "PA", "PLLC", "LC"}
+    return " ".join(w.lower() for w in words if w.upper() not in legal)
 
 
 def _norm_month(m):
@@ -180,7 +181,7 @@ def check(kind, payload, draft):
     for rx, what in BANNED:
         if rx.search(body):
             problems.append(f"contains {what}")
-    if _core_name(payload["agency"]) not in _core_name(body):
+    if _core_name(payload["agency"]) not in _core_name(draft.get("subject", "") + " " + body):
         problems.append("agency name missing")
     if kind == "kickoff":
         for field in ("kickoff_call", "access_and_roster_due", "go_live"):
