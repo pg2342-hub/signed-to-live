@@ -1,0 +1,14 @@
+[
+ {
+  "run": 1,
+  "label": "dev run 1 (collected)",
+  "requests": 63,
+  "usage": {
+   "input_tokens": 25387,
+   "output_tokens": 60493,
+   "cache_read_input_tokens": 40486,
+   "cache_creation_input_tokens": 653
+  },
+  "cost_usd": 0.6614
+ }
+]
