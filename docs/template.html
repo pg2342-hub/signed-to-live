@@ -41,7 +41,7 @@
 .gantt text{font:11.5px var(--mono);fill:var(--ink-2)}
 .gantt .lab{font:12.5px var(--sans);fill:var(--ink)}
 .tasks{list-style:none;margin:0;padding:0}
-.tasks li{display:grid;grid-template-columns:7.2em minmax(0,1fr) auto;gap:4px 14px;padding:9px 0;border-bottom:1px solid var(--rule);margin:0;font-size:14px;align-items:baseline}
+.tasks li{display:grid;grid-template-columns:9.6em minmax(0,1fr) auto;gap:4px 14px;padding:9px 0;border-bottom:1px solid var(--rule);margin:0;font-size:14px;align-items:baseline}
 .tasks .d{font:12.5px var(--mono);color:var(--ink-2)}
 .pri{font:500 11px/1.6 var(--mono);padding:0 8px;border-radius:999px;border:1px solid var(--rule);color:var(--ink-2)}
 .pri.high{border-color:var(--ink);color:var(--ink)}
@@ -92,7 +92,7 @@ ul.lim{margin:0;padding-left:20px;max-width:46em}
 ul.lim li{margin-bottom:10px}
 @media (max-width:1000px){.layout{grid-template-columns:minmax(0,1fr);gap:0}.side{position:static;margin-top:48px}}
 @media (max-width:860px){.desk{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:1fr}.rrow{grid-template-columns:minmax(0,1fr) auto}.rrow p{grid-column:1/-1}}
-@media (max-width:560px){.tasks li{grid-template-columns:6.4em minmax(0,1fr)}.tasks .pri{display:none}.adopt{grid-template-columns:1fr}.thead,.tbody,.facts{padding-left:18px;padding-right:18px}}
+@media (max-width:560px){.tasks li{grid-template-columns:8.4em minmax(0,1fr)}.tasks .pri{display:none}.adopt{grid-template-columns:1fr}.thead,.tbody,.facts{padding-left:18px;padding-right:18px}}
 </style></head><body><main>
 
 <div class="head">
@@ -107,7 +107,7 @@ ul.lim li{margin-bottom:10px}
   <ul class="hits" id="hits" aria-live="polite"></ul>
   <p class="exlab">Or one of the 50 test deals run in HubSpot</p>
   <div class="exlist" id="exs"></div>
-  <div class="knob"><label for="beyond">Patients per Medicare fee-for-service patient <output id="beyondv"></output></label>
+  <div class="knob"><label for="beyond">All patients for each Medicare fee-for-service patient <output id="beyondv"></output></label>
     <input type="range" id="beyond" min="1" max="4" step="0.25"><p>Medicare Advantage and other payers. An assumption; CMS counts only fee-for-service episodes.</p></div>
   <div class="knob"><label for="perwk">Visits per clinician per week <output id="perwkv"></output></label>
     <input type="range" id="perwk" min="15" max="35" step="1"><p>Full-time in-person visits. An assumption; agencies set their own productivity standard.</p></div>

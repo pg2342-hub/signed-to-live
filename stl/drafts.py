@@ -21,6 +21,8 @@ Rules for every email:
 - Use only the facts, dates and numbers in the input. Write every date as the month name and day, for example
   "December 17". Do not add any other number: no new percentages, no time savings, no counts that are not in the input.
 - Never promise an outcome (time saved, revenue, quality scores). The email is about getting the rollout done.
+- Name the agency at least once, spelled exactly as given in "agency" even if it looks misspelled (a legal suffix
+  like LLC may be dropped).
 - Warm, direct and brief. Clinicians and agency leaders are busy.
 
 Return JSON that matches the schema. In "asks", copy the exact sentence from the body that makes each ask."""
@@ -124,6 +126,10 @@ BANNED = [
 ]
 
 
+LIST_RE = re.compile(r"(?m)^\s*\d{1,2}[.)]\s")
+WEEK_RE = re.compile(r"\b[Ww]eek \d{1,2}\b")
+
+
 def _strings(x):
     if isinstance(x, dict):
         for v in x.values():
@@ -133,6 +139,12 @@ def _strings(x):
             yield from _strings(v)
     else:
         yield str(x)
+
+
+def _core_name(s):
+    """Lower case, no punctuation, no legal suffix: "New Horizon Home Care, LLC" matches "New Horizon Home Care"."""
+    words = re.sub(r"[^\w\s]", " ", s).split()
+    return " ".join(w.lower() for w in words if w.upper() not in KEEP_UPPER - {"HH", "HHA", "II", "III"})
 
 
 def _norm_month(m):
@@ -155,6 +167,8 @@ def check(kind, payload, draft):
             problems.append(f"date not in the plan: {mo} {d}")
     # numbers outside dates must come from the input
     stripped = DATE_RE.sub(" ", body)
+    stripped = LIST_RE.sub(" ", stripped)  # "1." list markers and "Week 2" labels are not facts
+    stripped = WEEK_RE.sub(" ", stripped)
     allowed_nums = {n.replace(",", "") for n in NUM_RE.findall(DATE_RE.sub(" ", text))}
     allowed_nums |= {"15"} if kind == "nudge" else set()  # the 15-minute huddle the task asks for
     for n in NUM_RE.findall(stripped):
@@ -166,7 +180,7 @@ def check(kind, payload, draft):
     for rx, what in BANNED:
         if rx.search(body):
             problems.append(f"contains {what}")
-    if payload["agency"].lower() not in body.lower():
+    if _core_name(payload["agency"]) not in _core_name(body):
         problems.append("agency name missing")
     if kind == "kickoff":
         for field in ("kickoff_call", "access_and_roster_due", "go_live"):

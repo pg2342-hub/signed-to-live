@@ -119,3 +119,12 @@ def test_check_catches_changed_percentage_and_missing_ask():
 
 def test_pretty_keeps_suffixes():
     assert drafts.pretty("TEST HOME HEALTH LLC") == "Test Home Health LLC"
+
+
+def test_check_ignores_list_markers_and_legal_suffix():
+    payload = drafts.kickoff_input(plan.build(AG, SIGNED))
+    payload["agency"] += ", LLC"
+    d = _good(payload)
+    d["body"] = d["body"].replace(", LLC", "")
+    d["body"] = d["body"].replace("[Implementation lead]", "1. One\n2. Two\n3. Three\n4. Four\n\n[Implementation lead]")
+    assert drafts.check("kickoff", payload, d) == []

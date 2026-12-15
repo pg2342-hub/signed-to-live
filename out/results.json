@@ -22,8 +22,37 @@
   "VISITS_PER_PERIOD": 8.4,
   "WEEKS_TRACKED": 4
  },
- "draft_requests": 0,
- "draft_runs": {},
+ "draft_requests": 63,
+ "draft_runs": {
+  "1": {
+   "drafts": 63,
+   "held": [
+    {
+     "ccn": "747649",
+     "kind": "kickoff",
+     "problems": [
+      "agency name missing",
+      "kickoff item not raised: Care started on time in 88.3% of admissi..."
+     ]
+    },
+    {
+     "ccn": "747649",
+     "kind": "nudge",
+     "problems": [
+      "agency name missing"
+     ]
+    },
+    {
+     "ccn": "457893",
+     "kind": "nudge",
+     "problems": [
+      "agency name missing"
+     ]
+    }
+   ],
+   "passed": 60
+  }
+ },
  "hubspot_passes": [],
  "national": {
   "agencies": 12409,
@@ -65,7 +94,7 @@
   "with_timely": 8775
  },
  "signed": "2026-12-16",
- "spend_usd": 0,
+ "spend_usd": 0.66,
  "test": [
   {
    "ccn": "453140",
