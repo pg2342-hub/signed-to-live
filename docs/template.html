@@ -173,7 +173,8 @@ let ROWS = [], current = null;
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const KEEP = new Set(["LLC","INC","HH","HHA","PC","LP","LLP","PLLC","II","III","USA","DBA"]);
-const pretty = n => n.split(/\s+/).map(w => KEEP.has(w.replace(/[,.]/g,"").toUpperCase()) ? w.toUpperCase() : w.charAt(0).toUpperCase() + w.slice(1).toLowerCase()).join(" ");
+const SMALL = new Set(["OF", "AND", "THE", "AT", "IN", "FOR", "ON"]);
+const pretty = n => n.replace(/\s*-\s*/g, "-").split(/\s+/).map((w, i) => { const c = w.replace(/[,.]/g, "").toUpperCase(); return KEEP.has(c) ? w.toUpperCase() : (i && SMALL.has(c)) ? w.toLowerCase() : w.split("-").map(x => x.charAt(0).toUpperCase() + x.slice(1).toLowerCase()).join("-"); }).join(" ");
 const md = iso => { const d = new Date(iso + "T12:00:00Z"); return d.toLocaleDateString("en-US", {month: "short", day: "numeric", timeZone: "UTC"}); };
 const fmt = n => n.toLocaleString("en-US");
 

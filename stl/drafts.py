@@ -62,12 +62,20 @@ ASKS = {"kickoff": ("emr_access", "roster", "training_dates"), "nudge": ("huddle
 KEEP_UPPER = {"LLC", "INC", "HH", "HHA", "PC", "LP", "LLP", "PLLC", "II", "III", "USA", "DBA"}
 
 
+SMALL = {"OF", "AND", "THE", "AT", "IN", "FOR", "ON"}
+
+
 def pretty(name):
     """CMS names are upper case; title-case them but keep suffixes like LLC."""
     words = []
-    for w in name.split():
+    for i, w in enumerate(re.sub(r"\s*-\s*", "-", name).split()):
         core = w.strip(",.").upper()
-        words.append(w.upper() if core in KEEP_UPPER else w.capitalize())
+        if core in KEEP_UPPER:
+            words.append(w.upper())
+        elif i and core in SMALL:
+            words.append(w.lower())
+        else:
+            words.append("-".join(x.capitalize() for x in w.split("-")))
     return " ".join(words)
 
 
@@ -119,7 +127,8 @@ DATE_RE = re.compile(rf"\b({MONTHS}|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov
 NUM_RE = re.compile(r"(?<![\w.])(\d+(?:[.,]\d+)?)(?![\w])")
 BANNED = [
     (re.compile(r"\bguarantee", re.I), "a guarantee"),
-    (re.compile(r"\bsav(e|es|ing)\b.{0,30}\b(hour|time|minute)", re.I), "a time-savings promise"),
+    (re.compile(r"\bsav(e|es|ed|ing)\b.{0,30}\b(hour|time|minute)", re.I), "a time-savings promise"),
+    (re.compile(r"\b(hours?|time|minutes?)\b.{0,20}\bsav(e|es|ed|ing)\b", re.I), "a time-savings promise"),
     (re.compile(r"\bROI\b|\brevenue\b", re.I), "an outcome claim"),
     (re.compile(r"[\w.+-]+@[\w-]+\.\w+"), "an email address"),
     (re.compile(r"\(?\d{3}\)?[ .-]\d{3}[ .-]\d{4}"), "a phone number"),
@@ -176,7 +185,7 @@ def check(kind, payload, draft):
         if n.replace(",", "") not in allowed_nums:
             problems.append(f"number not in the input: {n}")
     for pct in re.findall(r"\d+(?:\.\d+)?\s?%", body):
-        if pct.replace(" ", "") not in text:
+        if not re.search(r"(?<![\d.])" + re.escape(pct.replace(" ", "")), text):
             problems.append(f"percentage not in the input: {pct}")
     for rx, what in BANNED:
         if rx.search(body):
@@ -190,7 +199,9 @@ def check(kind, payload, draft):
                 problems.append(f"missing the {field.replace('_', ' ')} date")
         for f in payload["raise_at_kickoff"]:
             nums = [n for n in NUM_RE.findall(f) if "." in n]
-            if nums and nums[0] not in body:  # the agency's own figure must be raised as given
+            if nums and not re.search(
+                r"(?<![\d.])" + re.escape(nums[0]) + r"(?!\d)", body
+            ):  # the agency's own figure must be raised as given
                 problems.append(f"kickoff item not raised: {f[:40]}...")
     got = {a.get("id"): a.get("sentence", "") for a in draft.get("asks", [])}
     for ask in ASKS[kind]:

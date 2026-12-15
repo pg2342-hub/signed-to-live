@@ -30,7 +30,7 @@ def recorded_drafts():
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["ping", "seed", "run"])
+    ap.add_argument("cmd", choices=["ping", "seed", "run", "reset"])
     ap.add_argument("--pass", dest="n", default="1")
     a = ap.parse_args()
     http = hubspot.Http(os.environ["HUBSPOT_TOKEN"])
@@ -38,6 +38,10 @@ def main():
     if a.cmd == "ping":
         r = http("GET", "/crm/v3/objects/deals", params={"limit": 1})
         print("token ok; deals visible:", len(r.get("results", [])))
+        return
+    if a.cmd == "reset":
+        hub.reset()
+        print("archived:", dict(collections.Counter(w["write"] for w in hub.log)))
         return
     plans = {p["ccn"]: p for p in sample.load_sample()}
     if a.cmd == "seed":

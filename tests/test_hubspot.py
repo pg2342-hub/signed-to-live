@@ -83,3 +83,15 @@ def test_stalled_rollouts_go_to_at_risk_with_a_note_when_the_draft_passes():
     assert len(at_risk) == len(stalled)
     notes = [pr for (t, _), pr in http.objects.items() if t == "notes"]
     assert any("Adoption note draft, ready" in n["hs_note_body"] for n in notes)
+
+
+def test_live_ticket_moves_to_at_risk_when_charting_drops():
+    from stl import hubspot
+
+    http = FakeHttp()
+    hub = hubspot.Hub(http)
+    pid, stages = hub.pipeline()
+    t = hub.create("tickets", {"hs_pipeline": pid, "hs_pipeline_stage": stages["Live"]})
+    stall = {"stalled": [{"discipline": "nurses"}]}
+    assert hub.weekly(t["id"], stages["Live"], stages, stall, "2027-02-10", None) is True
+    assert hub.weekly(t["id"], stages["At risk"], stages, stall, "2027-02-10", None) is False

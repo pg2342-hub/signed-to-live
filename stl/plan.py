@@ -15,6 +15,7 @@ THERAPY = ("pt", "ot", "speech")
 HOLIDAYS = {
     dt.date.fromisoformat(x)
     for x in (
+        "2026-11-11",
         "2026-11-26",
         "2026-12-25",
         "2027-01-01",
@@ -24,6 +25,8 @@ HOLIDAYS = {
         "2027-06-18",
         "2027-07-05",
         "2027-09-06",
+        "2027-10-11",
+        "2027-11-11",
         "2027-11-25",
         "2027-12-24",
         "2027-12-31",
@@ -49,13 +52,15 @@ def pct(x):
 def size(a, beyond_ffs=C.BEYOND_FFS, per_week=C.VISITS_PER_CLINICIAN_WEEK):
     eps = a.get("episodes")
     if not eps:
-        return {"known": False}
+        return {"known": False, "why": "no_episodes"}
     periods = eps / C.EPISODE_YEARS * beyond_ffs
     svc = set(a.get("services") or [])
     nurse_v = periods * C.NURSING_VISITS_PER_PERIOD / 52 if "nursing" in svc else 0.0
     ther_v = periods * C.THERAPY_VISITS_PER_PERIOD / 52 if svc & set(THERAPY) else 0.0
     nurses = max(1, math.ceil(nurse_v / per_week)) if nurse_v else 0
     therapists = max(1, math.ceil(ther_v / per_week)) if ther_v else 0
+    if not nurses + therapists:  # CMS lists no nursing or therapy line, so the count can't come from volume
+        return {"known": False, "why": "no_services"}
     return {
         "known": True,
         "ffs_episodes_per_year": round(eps / C.EPISODE_YEARS),
@@ -112,10 +117,15 @@ def flags(a, sz, live_day):
             }
         )
     if not sz["known"]:
+        why = (
+            "CMS has no episode count for this agency"
+            if sz.get("why") == "no_episodes"
+            else "CMS lists no nursing or therapy service for this agency"
+        )
         out.append(
             {
                 "key": "unsized",
-                "text": "CMS has no episode count for this agency, so the clinician count is unknown. Get the roster before booking training.",
+                "text": f"{why}, so the clinician count is unknown. Get the roster before booking training.",
             }
         )
     if a.get("certified") and a["certified"] >= 2024:

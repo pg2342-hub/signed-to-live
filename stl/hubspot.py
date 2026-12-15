@@ -38,7 +38,7 @@ class Http:
 
 
 def ms(d):
-    """HubSpot wants dates as epoch milliseconds; tasks are due 9 AM Pacific on the day."""
+    """HubSpot wants dates as epoch milliseconds; tasks are due 17:00 UTC (morning Pacific) on the day."""
     t = dt.datetime.combine(dt.date.fromisoformat(d), dt.time(17, 0), tzinfo=dt.timezone.utc)
     return str(int(t.timestamp() * 1000))
 
@@ -181,9 +181,13 @@ class Hub:
             self.link("tasks", task["id"], "tickets", ticket_id)
 
     def weekly(self, ticket_id, stage_now, stages, stall, check_date, nudge):
-        """After go-live: Live if every discipline charts, At risk with a nudge if one stalls. Skips if already moved."""
+        """After go-live, each week: Live if every discipline charts, At risk with a nudge if one stalls.
+
+        A ticket already in the right stage is left alone, so the same week run twice writes nothing; a Live
+        ticket whose charting drops moves to At risk the week it does.
+        """
         want = "At risk" if stall["stalled"] else "Live"
-        if stage_now in (stages["At risk"], stages["Live"], stages["Adoption confirmed"]):
+        if stage_now in (stages[want], stages["Adoption confirmed"]):
             return False
         self.h(
             "PATCH", f"/crm/v3/objects/tickets/{ticket_id}", json={"properties": {"hs_pipeline_stage": stages[want]}}
@@ -192,6 +196,23 @@ class Hub:
         if stall["stalled"]:
             self._note_or_task(ticket_id, check_date, "Adoption note draft", nudge)
         return True
+
+    def archive(self, obj, oid):
+        """HubSpot's DELETE archives: the record goes to the recycle bin and can be restored for 90 days."""
+        self.h("DELETE", f"/crm/v3/objects/{obj}/{oid}")
+        self.log.append({"write": f"archive_{obj}"})
+
+    def reset(self):
+        """Archive the test deals and every rollout this build opened, so the test can start over."""
+        pid, _ = self.pipeline()
+        for t in self.rollout_tickets(pid):
+            for obj in ("tasks", "notes", "companies"):
+                for oid in self.assoc_ids("tickets", t["id"], obj):
+                    self.archive(obj, oid)
+            self.archive("tickets", t["id"])
+        for d in self.won_deals():
+            if CCN_RE.search(d["properties"].get("dealname") or ""):
+                self.archive("deals", d["id"])
 
     def rollout_tickets(self, pipeline_id):
         return self.search(

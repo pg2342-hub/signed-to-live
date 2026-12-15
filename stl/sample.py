@@ -5,7 +5,7 @@ import random
 
 from stl import cms, plan
 
-SIGNED = dt.date(2026, 12, 16)  # the test deals are all marked won on this date
+SIGNED = dt.date(2027, 1, 13)  # the test deals are all marked won on this date
 N = 50
 PER_STATE = 4
 

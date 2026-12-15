@@ -1,7 +1,7 @@
 // The same rollout plan as stl/plan.py, for the page. tests/test_js_parity.py checks the two agree on every agency.
 (function (root) {
-  const HOLIDAYS = new Set(["2026-11-26", "2026-12-25", "2027-01-01", "2027-01-18", "2027-02-15", "2027-05-31",
-    "2027-06-18", "2027-07-05", "2027-09-06", "2027-11-25", "2027-12-24", "2027-12-31"]);
+  const HOLIDAYS = new Set(["2026-11-11", "2026-11-26", "2026-12-25", "2027-01-01", "2027-01-18", "2027-02-15", "2027-05-31",
+    "2027-06-18", "2027-07-05", "2027-09-06", "2027-10-11", "2027-11-11", "2027-11-25", "2027-12-24", "2027-12-31"]);
   const SVC = ["nursing", "pt", "ot", "speech", "social", "aide"];
   const THERAPY = ["pt", "ot", "speech"];
 
@@ -35,13 +35,14 @@
   }
 
   function size(a, C, beyond, perWeek) {
-    if (!a.episodes) return { known: false };
+    if (!a.episodes) return { known: false, why: "no_episodes" };
     const periods = a.episodes / C.EPISODE_YEARS * beyond;
     const svc = new Set(a.services);
     const nurseV = svc.has("nursing") ? periods * C.NURSING_VISITS_PER_PERIOD / 52 : 0;
     const therV = THERAPY.some(t => svc.has(t)) ? periods * C.THERAPY_VISITS_PER_PERIOD / 52 : 0;
     const nurses = nurseV ? Math.max(1, Math.ceil(nurseV / perWeek)) : 0;
     const therapists = therV ? Math.max(1, Math.ceil(therV / perWeek)) : 0;
+    if (!(nurses + therapists)) return { known: false, why: "no_services" };
     return {
       known: true,
       ffs_episodes_per_year: pyRound(a.episodes / C.EPISODE_YEARS),
@@ -76,7 +77,7 @@
     if (p !== null && p !== undefined && p < C.NATIONAL_INFO_TO_PROVIDER - 10) {
       out.push({ key: "handoff_gap", text: `Health information reached the next provider in ${fmt1(p)}% of transfers, against ${fmt1(C.NATIONAL_INFO_TO_PROVIDER)}% nationally. Show the discharge and transfer notes in training.` });
     }
-    if (!sz.known) out.push({ key: "unsized", text: "CMS has no episode count for this agency, so the clinician count is unknown. Get the roster before booking training." });
+    if (!sz.known) out.push({ key: "unsized", text: `${sz.why === "no_episodes" ? "CMS has no episode count for this agency" : "CMS lists no nursing or therapy service for this agency"}, so the clinician count is unknown. Get the roster before booking training.` });
     if (a.certified && a.certified >= 2024) out.push({ key: "new_agency", text: `Medicare-certified in ${a.certified}. Expect a small team still building its documentation habits.` });
     if (sz.known && sz.charting_clinicians > 40) out.push({ key: "super_users", text: `About ${sz.charting_clinicians} clinicians will chart. Name one super user per 10 so questions stay inside the agency.` });
     if (liveDay > C.TARGET_LIVE_DAY) out.push({ key: "past_target", text: `Training runs to business day ${liveDay - 1}, past the 14-day go-live target. Add a third session a day or train super users first.` });
