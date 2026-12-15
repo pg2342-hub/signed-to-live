@@ -30,6 +30,12 @@ def add_business_days(start, n):
     return d
 
 
+def pct(x):
+    """CMS rates have two decimals; round half up to one decimal in integer steps (docs/plan.js does the same)."""
+    v = round(x * 100)
+    return f"{(v + 5) // 10 / 10:.1f}"
+
+
 def size(a, beyond_ffs=C.BEYOND_FFS, per_week=C.VISITS_PER_CLINICIAN_WEEK):
     eps = a.get("episodes")
     if not eps:
@@ -75,13 +81,13 @@ def flags(a, sz, live_day):
     if t is not None and t < C.NATIONAL_TIMELY_START - 3:
         out.append({
             "key": "late_start",
-            "text": f"Care started on time in {t:.1f}% of admissions in 2025, against {C.NATIONAL_TIMELY_START:.1f}% nationally. Ask how referrals reach a nurse today; intake is the follow-on conversation.",
+            "text": f"Care started on time in {pct(t)}% of admissions in 2025, against {pct(C.NATIONAL_TIMELY_START)}% nationally. Ask how referrals reach a nurse today; intake is the follow-on conversation.",
         })
     p = a.get("info_provider")
     if p is not None and p < C.NATIONAL_INFO_TO_PROVIDER - 10:
         out.append({
             "key": "handoff_gap",
-            "text": f"Health information reached the next provider in {p:.1f}% of transfers, against {C.NATIONAL_INFO_TO_PROVIDER:.1f}% nationally. Show the discharge and transfer notes in training.",
+            "text": f"Health information reached the next provider in {pct(p)}% of transfers, against {pct(C.NATIONAL_INFO_TO_PROVIDER)}% nationally. Show the discharge and transfer notes in training.",
         })
     if not sz["known"]:
         out.append({

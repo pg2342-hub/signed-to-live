@@ -1,0 +1,1398 @@
+{
+ "config": {
+  "ACCESS_DUE_DAY": 5,
+  "ADOPTION_CHECK_DAY": 30,
+  "BEYOND_FFS": 2.0,
+  "CMS_FILE": "https://data.cms.gov/provider-data/sites/default/files/resources/92900270a41131976715718c15738673_1791237945/HH_Provider_Oct2026.csv",
+  "EPISODE_YEARS": 2,
+  "FIRST_TRAINING_DAY": 6,
+  "KICKOFF_DAY": 2,
+  "NATIONAL_INFO_TO_PROVIDER": 81.9,
+  "NATIONAL_MEDIAN_STARS": 3.0,
+  "NATIONAL_TIMELY_START": 96.59,
+  "NURSING_VISITS_PER_PERIOD": 4.1,
+  "PERIODS_PER_USER": 3.1,
+  "SESSIONS_PER_DAY": 2,
+  "STALL_SHARE": 0.6,
+  "TARGET_LIVE_DAY": 10,
+  "THERAPY_VISITS_PER_PERIOD": 3.8,
+  "TRAINING_GROUP": 10,
+  "VALUE_REVIEW_DAY": 45,
+  "VISITS_PER_CLINICIAN_WEEK": 25,
+  "VISITS_PER_PERIOD": 8.4,
+  "WEEKS_TRACKED": 4
+ },
+ "draft_requests": 0,
+ "draft_runs": {},
+ "hubspot_passes": [],
+ "national": {
+  "agencies": 12409,
+  "bands": [
+   {
+    "hi": 4,
+    "lo": 1,
+    "n": 5268
+   },
+   {
+    "hi": 9,
+    "lo": 5,
+    "n": 1696
+   },
+   {
+    "hi": 19,
+    "lo": 10,
+    "n": 1061
+   },
+   {
+    "hi": 39,
+    "lo": 20,
+    "n": 389
+   },
+   {
+    "hi": 1000000,
+    "lo": 40,
+    "n": 127
+   }
+  ],
+  "handoff_gap": 2020,
+  "late_start": 2376,
+  "median_charting_clinicians": 4.0,
+  "new_agency": 1218,
+  "on_target": 9477,
+  "sized": 9500,
+  "unsized": 2909,
+  "with_info": 7356,
+  "with_timely": 8775
+ },
+ "signed": "2026-12-16",
+ "spend_usd": 0,
+ "test": [
+  {
+   "ccn": "453140",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 2
+    },
+    "therapists": {
+     "active": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "clinicians": 1
+    }
+   }
+  },
+  {
+   "ccn": "047139",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 2
+    },
+    "therapists": {
+     "active": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 2
+    }
+   }
+  },
+  {
+   "ccn": "047818",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 2
+    },
+    "therapists": {
+     "active": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 2
+    }
+   }
+  },
+  {
+   "ccn": "059402",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [
+    "therapists"
+   ],
+   "weeks": {
+    "nurses": {
+     "active": [
+      1,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 2
+    },
+    "therapists": {
+     "active": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "clinicians": 2
+    }
+   }
+  },
+  {
+   "ccn": "077260",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [
+    "nurses",
+    "therapists"
+   ],
+   "weeks": {
+    "nurses": {
+     "active": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "clinicians": 2
+    },
+    "therapists": {
+     "active": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "clinicians": 2
+    }
+   }
+  },
+  {
+   "ccn": "117126",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [
+    "therapists"
+   ],
+   "weeks": {
+    "nurses": {
+     "active": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 2
+    },
+    "therapists": {
+     "active": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "clinicians": 2
+    }
+   }
+  },
+  {
+   "ccn": "148092",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 2
+    },
+    "therapists": {
+     "active": [
+      1,
+      1,
+      2,
+      2
+     ],
+     "clinicians": 2
+    }
+   }
+  },
+  {
+   "ccn": "197252",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 2
+    },
+    "therapists": {
+     "active": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 2
+    }
+   }
+  },
+  {
+   "ccn": "237059",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      1,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 2
+    },
+    "therapists": {
+     "active": [
+      1,
+      1,
+      2,
+      2
+     ],
+     "clinicians": 2
+    }
+   }
+  },
+  {
+   "ccn": "347036",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 2
+    },
+    "therapists": {
+     "active": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 2
+    }
+   }
+  },
+  {
+   "ccn": "387075",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [
+    "therapists"
+   ],
+   "weeks": {
+    "nurses": {
+     "active": [
+      1,
+      1,
+      2,
+      2
+     ],
+     "clinicians": 2
+    },
+    "therapists": {
+     "active": [
+      1,
+      1,
+      1,
+      2
+     ],
+     "clinicians": 2
+    }
+   }
+  },
+  {
+   "ccn": "447585",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [
+    "therapists"
+   ],
+   "weeks": {
+    "nurses": {
+     "active": [
+      1,
+      1,
+      2,
+      2
+     ],
+     "clinicians": 2
+    },
+    "therapists": {
+     "active": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "clinicians": 2
+    }
+   }
+  },
+  {
+   "ccn": "527158",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 2
+    },
+    "therapists": {
+     "active": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 2
+    }
+   }
+  },
+  {
+   "ccn": "559147",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [
+    "nurses"
+   ],
+   "weeks": {
+    "nurses": {
+     "active": [
+      2,
+      1,
+      1,
+      1
+     ],
+     "clinicians": 2
+    },
+    "therapists": {
+     "active": [
+      1,
+      1,
+      2,
+      2
+     ],
+     "clinicians": 2
+    }
+   }
+  },
+  {
+   "ccn": "559521",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 2
+    },
+    "therapists": {
+     "active": [
+      1,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 2
+    }
+   }
+  },
+  {
+   "ccn": "747649",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [
+    "nurses"
+   ],
+   "weeks": {
+    "nurses": {
+     "active": [
+      2,
+      1,
+      1,
+      1
+     ],
+     "clinicians": 2
+    },
+    "therapists": {
+     "active": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 2
+    }
+   }
+  },
+  {
+   "ccn": "059167",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [
+    "therapists"
+   ],
+   "weeks": {
+    "nurses": {
+     "active": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "clinicians": 3
+    },
+    "therapists": {
+     "active": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "clinicians": 2
+    }
+   }
+  },
+  {
+   "ccn": "297241",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 3
+    },
+    "therapists": {
+     "active": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 2
+    }
+   }
+  },
+  {
+   "ccn": "677457",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 3
+    },
+    "therapists": {
+     "active": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 2
+    }
+   }
+  },
+  {
+   "ccn": "067475",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "clinicians": 3
+    },
+    "therapists": {
+     "active": [
+      2,
+      3,
+      3,
+      3
+     ],
+     "clinicians": 3
+    }
+   }
+  },
+  {
+   "ccn": "147029",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      3,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 3
+    },
+    "therapists": {
+     "active": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 3
+    }
+   }
+  },
+  {
+   "ccn": "147945",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 3
+    },
+    "therapists": {
+     "active": [
+      2,
+      2,
+      2,
+      3
+     ],
+     "clinicians": 3
+    }
+   }
+  },
+  {
+   "ccn": "297211",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 3
+    },
+    "therapists": {
+     "active": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 3
+    }
+   }
+  },
+  {
+   "ccn": "398270",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 3
+    },
+    "therapists": {
+     "active": [
+      3,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 3
+    }
+   }
+  },
+  {
+   "ccn": "497617",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 3
+    },
+    "therapists": {
+     "active": [
+      2,
+      3,
+      3,
+      3
+     ],
+     "clinicians": 3
+    }
+   }
+  },
+  {
+   "ccn": "683170",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 3
+    },
+    "therapists": {
+     "active": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 3
+    }
+   }
+  },
+  {
+   "ccn": "087007",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      3,
+      3,
+      3,
+      2
+     ],
+     "clinicians": 4
+    },
+    "therapists": {
+     "active": [
+      3,
+      3,
+      3,
+      2
+     ],
+     "clinicians": 3
+    }
+   }
+  },
+  {
+   "ccn": "347028",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "clinicians": 4
+    },
+    "therapists": {
+     "active": [
+      2,
+      3,
+      3,
+      3
+     ],
+     "clinicians": 3
+    }
+   }
+  },
+  {
+   "ccn": "108235",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      3,
+      4,
+      4,
+      4
+     ],
+     "clinicians": 4
+    },
+    "therapists": {
+     "active": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "clinicians": 4
+    }
+   }
+  },
+  {
+   "ccn": "109541",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "clinicians": 4
+    },
+    "therapists": {
+     "active": [
+      3,
+      4,
+      4,
+      4
+     ],
+     "clinicians": 4
+    }
+   }
+  },
+  {
+   "ccn": "398067",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      3,
+      3,
+      3,
+      2
+     ],
+     "clinicians": 4
+    },
+    "therapists": {
+     "active": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "clinicians": 4
+    }
+   }
+  },
+  {
+   "ccn": "427129",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "clinicians": 4
+    },
+    "therapists": {
+     "active": [
+      3,
+      3,
+      3,
+      4
+     ],
+     "clinicians": 4
+    }
+   }
+  },
+  {
+   "ccn": "277090",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [
+    "therapists"
+   ],
+   "weeks": {
+    "nurses": {
+     "active": [
+      3,
+      4,
+      4,
+      4
+     ],
+     "clinicians": 5
+    },
+    "therapists": {
+     "active": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "clinicians": 4
+    }
+   }
+  },
+  {
+   "ccn": "467231",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "clinicians": 5
+    },
+    "therapists": {
+     "active": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "clinicians": 4
+    }
+   }
+  },
+  {
+   "ccn": "107684",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "clinicians": 5
+    },
+    "therapists": {
+     "active": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "clinicians": 5
+    }
+   }
+  },
+  {
+   "ccn": "347099",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "clinicians": 5
+    },
+    "therapists": {
+     "active": [
+      3,
+      3,
+      4,
+      4
+     ],
+     "clinicians": 5
+    }
+   }
+  },
+  {
+   "ccn": "247087",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "clinicians": 6
+    },
+    "therapists": {
+     "active": [
+      4,
+      4,
+      3,
+      3
+     ],
+     "clinicians": 5
+    }
+   }
+  },
+  {
+   "ccn": "517054",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [
+    "therapists"
+   ],
+   "weeks": {
+    "nurses": {
+     "active": [
+      4,
+      5,
+      5,
+      5
+     ],
+     "clinicians": 6
+    },
+    "therapists": {
+     "active": [
+      3,
+      3,
+      2,
+      2
+     ],
+     "clinicians": 5
+    }
+   }
+  },
+  {
+   "ccn": "417049",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      5,
+      6,
+      6,
+      6
+     ],
+     "clinicians": 6
+    },
+    "therapists": {
+     "active": [
+      5,
+      5,
+      5,
+      5
+     ],
+     "clinicians": 6
+    }
+   }
+  },
+  {
+   "ccn": "347112",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      5,
+      5,
+      6,
+      6
+     ],
+     "clinicians": 7
+    },
+    "therapists": {
+     "active": [
+      4,
+      5,
+      5,
+      5
+     ],
+     "clinicians": 6
+    }
+   }
+  },
+  {
+   "ccn": "507101",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      6,
+      6,
+      6,
+      6
+     ],
+     "clinicians": 7
+    },
+    "therapists": {
+     "active": [
+      3,
+      3,
+      4,
+      4
+     ],
+     "clinicians": 6
+    }
+   }
+  },
+  {
+   "ccn": "377633",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      8,
+      7,
+      7,
+      6
+     ],
+     "clinicians": 8
+    },
+    "therapists": {
+     "active": [
+      7,
+      7,
+      7,
+      7
+     ],
+     "clinicians": 7
+    }
+   }
+  },
+  {
+   "ccn": "267576",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [
+    "therapists"
+   ],
+   "weeks": {
+    "nurses": {
+     "active": [
+      7,
+      8,
+      8,
+      8
+     ],
+     "clinicians": 8
+    },
+    "therapists": {
+     "active": [
+      5,
+      4,
+      4,
+      3
+     ],
+     "clinicians": 8
+    }
+   }
+  },
+  {
+   "ccn": "217072",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      9,
+      9,
+      9,
+      9
+     ],
+     "clinicians": 9
+    },
+    "therapists": {
+     "active": [
+      5,
+      6,
+      7,
+      7
+     ],
+     "clinicians": 8
+    }
+   }
+  },
+  {
+   "ccn": "187084",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      6,
+      6,
+      6,
+      6
+     ],
+     "clinicians": 10
+    },
+    "therapists": {
+     "active": [
+      8,
+      8,
+      9,
+      9
+     ],
+     "clinicians": 9
+    }
+   }
+  },
+  {
+   "ccn": "387098",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      9,
+      8,
+      8,
+      8
+     ],
+     "clinicians": 11
+    },
+    "therapists": {
+     "active": [
+      6,
+      7,
+      7,
+      8
+     ],
+     "clinicians": 10
+    }
+   }
+  },
+  {
+   "ccn": "148296",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      11,
+      12,
+      12,
+      12
+     ],
+     "clinicians": 12
+    },
+    "therapists": {
+     "active": [
+      10,
+      10,
+      9,
+      8
+     ],
+     "clinicians": 12
+    }
+   }
+  },
+  {
+   "ccn": "457893",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [
+    "nurses"
+   ],
+   "weeks": {
+    "nurses": {
+     "active": [
+      11,
+      10,
+      8,
+      7
+     ],
+     "clinicians": 16
+    },
+    "therapists": {
+     "active": [
+      10,
+      9,
+      9,
+      9
+     ],
+     "clinicians": 15
+    }
+   }
+  },
+  {
+   "ccn": "317075",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [
+    "nurses"
+   ],
+   "weeks": {
+    "nurses": {
+     "active": [
+      13,
+      12,
+      12,
+      11
+     ],
+     "clinicians": 23
+    },
+    "therapists": {
+     "active": [
+      17,
+      16,
+      16,
+      15
+     ],
+     "clinicians": 21
+    }
+   }
+  },
+  {
+   "ccn": "317089",
+   "kickoff": null,
+   "nudge": null,
+   "stalled": [],
+   "weeks": {
+    "nurses": {
+     "active": [
+      22,
+      24,
+      25,
+      27
+     ],
+     "clinicians": 28
+    },
+    "therapists": {
+     "active": [
+      21,
+      19,
+      18,
+      16
+     ],
+     "clinicians": 26
+    }
+   }
+  }
+ ]
+}
