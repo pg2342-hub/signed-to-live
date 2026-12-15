@@ -11,6 +11,7 @@ from stl import drafts, sample  # noqa: E402
 
 def short(name, cap=28):
     """Cut a long agency name at a word boundary."""
+    name = name.split(",")[0]
     if len(name) <= cap:
         return name
     return name[:cap].rsplit(" ", 1)[0].rstrip(",")

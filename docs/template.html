@@ -264,13 +264,14 @@ function results() {
   const rows = [];
   if (passes.length) {
     const p1 = passes[0], last = passes[passes.length - 1];
-    rows.push([`Rollouts opened from ${p1.won_deals_read} won deals`, p1.rollouts_opened, `Pass 1 wrote ${fmt(p1.write_total)} objects and links: ${Object.entries(p1.writes).map(([k, v]) => `${v} ${k}`).join(", ")}. ${p1.api_calls} API calls.`]);
+    rows.push([`Rollouts opened from ${p1.won_deals_read} won deals`, p1.rollouts_opened, `Pass 1 wrote ${fmt(p1.write_total)} objects and links: ${Object.entries(p1.writes).map(([k, v]) => `${fmt(v)} ${({association: "links", companies: "companies", notes: "notes", pipeline: "pipeline", tasks: "tasks", ticket_stage: "stage moves", tickets: "tickets"})[k] || k}`).join(", ")}. ${fmt(p1.api_calls)} API calls.`]);
     rows.push([`Writes on pass ${last.pass}`, last.write_total, `Same deals, same account. Every deal already had its ticket, so nothing was created twice.`]);
   }
   const ks = Object.keys(runs).sort();
   if (ks.length) {
     const tot = ks.map(k => runs[k]);
-    rows.push([`Drafts that passed every check, ${ks.length} runs`, tot.map(r => r.passed).join(", "), `Out of ${tot[0].drafts} drafts a run (a kickoff for each of 50 agencies, a nudge for each stalled rollout). Held drafts become a write-by-hand task.`]);
+    const fin = tot.slice(1);
+    rows.push([`Drafts that passed every check, final ${fin.length} runs`, `${fin.reduce((a, r) => a + r.passed, 0)} of ${fin.reduce((a, r) => a + r.drafts, 0)}`, `${fin.map(r => r.passed).join(", ")} of ${tot[0].drafts} a run (a kickoff for each of 50 agencies, a nudge for each stalled rollout). Every held draft left out the agency's own on-time start figure, and became a write-by-hand task. The last run is the one posted to HubSpot.`]);
   }
   $("#res").innerHTML = rows.map(r => `<div class="rrow"><div class="what">${r[0]}</div><div class="score"><b>${r[1]}</b></div><p>${r[2]}</p></div>`).join("") || `<div class="rrow"><p>The HubSpot run is recorded here once it has run.</p></div>`;
   const stalled = R.test.filter(t => t.stalled.length).length;
