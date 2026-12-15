@@ -58,14 +58,28 @@ def test_stalled_rollouts_go_to_at_risk_with_a_note_when_the_draft_passes():
         f"Could we hold a 15-minute huddle with the {payload['discipline']} this week? "
         "We could pair each person who has not started with a colleague who has.\n\n[Implementation lead]"
     )
-    rec = {f"nudge-{c}": {"subject": "Charting check-in", "body": body, "asks": [
-        {"id": "huddle", "sentence": f"Could we hold a 15-minute huddle with the {payload['discipline']} this week?"},
-        {"id": "pairing", "sentence": "We could pair each person who has not started with a colleague who has."},
-    ]}}
+    rec = {
+        f"nudge-{c}": {
+            "subject": "Charting check-in",
+            "body": body,
+            "asks": [
+                {
+                    "id": "huddle",
+                    "sentence": f"Could we hold a 15-minute huddle with the {payload['discipline']} this week?",
+                },
+                {
+                    "id": "pairing",
+                    "sentence": "We could pair each person who has not started with a colleague who has.",
+                },
+            ],
+        }
+    }
     assert drafts.check("nudge", payload, rec[f"nudge-{c}"]) == []
     runner.run_pass(hub, plans, rec)
     pid, stages = hub.pipeline()
-    at_risk = [i for (t, i), pr in http.objects.items() if t == "tickets" and pr["hs_pipeline_stage"] == stages["At risk"]]
+    at_risk = [
+        i for (t, i), pr in http.objects.items() if t == "tickets" and pr["hs_pipeline_stage"] == stages["At risk"]
+    ]
     assert len(at_risk) == len(stalled)
     notes = [pr for (t, _), pr in http.objects.items() if t == "notes"]
     assert any("Adoption note draft, ready" in n["hs_note_body"] for n in notes)

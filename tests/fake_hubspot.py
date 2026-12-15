@@ -17,8 +17,11 @@ class FakeHttp:
         if path == "/crm/v3/pipelines/tickets":
             if method == "GET":
                 return {"results": self.pipelines}
-            p = {"id": str(next(self.ids)), "label": json["label"],
-                 "stages": [{"id": str(next(self.ids)), "label": s["label"]} for s in json["stages"]]}
+            p = {
+                "id": str(next(self.ids)),
+                "label": json["label"],
+                "stages": [{"id": str(next(self.ids)), "label": s["label"]} for s in json["stages"]],
+            }
             self.pipelines.append(p)
             return p
         m = re.fullmatch(r"/crm/v3/objects/(\w+)/search", path)
@@ -26,7 +29,9 @@ class FakeHttp:
             obj = m.group(1)
             res = []
             for (t, i), props in self.objects.items():
-                if t == obj and all(props.get(f["propertyName"]) == f["value"] for f in json["filterGroups"][0]["filters"]):
+                if t == obj and all(
+                    props.get(f["propertyName"]) == f["value"] for f in json["filterGroups"][0]["filters"]
+                ):
                     res.append({"id": i, "properties": dict(props)})
             return {"results": res}
         m = re.fullmatch(r"/crm/v3/objects/(\w+)", path)

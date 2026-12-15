@@ -19,7 +19,7 @@ def test_js_matches_python_on_every_agency(tmp_path):
     rows.write_text(json.dumps(compact(agencies)))
     cfg = {k: getattr(C, k) for k in dir(C) if k.isupper()}
     js = f"""
-const P = require({json.dumps(str(Path('docs/plan.js').resolve()))});
+const P = require({json.dumps(str(Path("docs/plan.js").resolve()))});
 const rows = require({json.dumps(str(rows))});
 const C = {json.dumps(cfg)};
 process.stdout.write(JSON.stringify(rows.map(r => P.build(P.agency(r), {json.dumps(sample.SIGNED.isoformat())}, C))));

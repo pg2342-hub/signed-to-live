@@ -99,9 +99,7 @@ def nudge_input(p, stall):
         "agency": pretty(p["name"]),
         "go_live": _md(p["live_date"]),
         "discipline": label,
-        "weekly_charting": [
-            {"week": i + 1, "charted": a, "of": s["clinicians"]} for i, a in enumerate(s["active"])
-        ],
+        "weekly_charting": [{"week": i + 1, "charted": a, "of": s["clinicians"]} for i, a in enumerate(s["active"])],
     }
 
 

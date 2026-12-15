@@ -33,11 +33,17 @@ def params(model, effort, system, schema, content, max_tokens=16000):
     )
 
 
-def run_batch(client, items):
-    """items: list of (custom_id, params). Returns (results by id, usage, cost in dollars)."""
+def run_batch(client, items, batch_id=None):
+    """items: list of (custom_id, params). Returns (results by id, usage, cost in dollars).
+
+    With batch_id, collects an earlier batch instead of paying for a new one.
+    """
     from anthropic.types.messages.batch_create_params import Request
 
-    b = client.messages.batches.create(requests=[Request(custom_id=i, params=p) for i, p in items])
+    if batch_id:
+        b = client.messages.batches.retrieve(batch_id)
+    else:
+        b = client.messages.batches.create(requests=[Request(custom_id=i, params=p) for i, p in items])
     print(f"batch {b.id}: {len(items)} requests", flush=True)
     while True:
         b = client.messages.batches.retrieve(b.id)

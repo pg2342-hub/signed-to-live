@@ -98,7 +98,9 @@ def test_check_passes_a_clean_kickoff():
 def test_check_catches_invented_number_date_and_promise():
     payload = drafts.kickoff_input(plan.build(AG, SIGNED))
     d = _good(payload)
-    d["body"] = d["body"].replace("[Implementation lead]", "Most teams save 2 hours a day by January 9.\n\n[Implementation lead]")
+    d["body"] = d["body"].replace(
+        "[Implementation lead]", "Most teams save 2 hours a day by January 9.\n\n[Implementation lead]"
+    )
     probs = " | ".join(drafts.check("kickoff", payload, d))
     assert "number not in the input: 2" in probs
     assert "date not in the plan" in probs

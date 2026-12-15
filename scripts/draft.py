@@ -32,6 +32,7 @@ def main():
     ap.add_argument("--runs", default="1")
     ap.add_argument("--only", default="")
     ap.add_argument("--label", default="")
+    ap.add_argument("--batch", default="", help="collect this earlier batch instead of sending a new one")
     a = ap.parse_args()
     import anthropic
 
@@ -43,8 +44,9 @@ def main():
     spend = json.loads(spend_path.read_text()) if spend_path.exists() else []
     for r in runs:
         items = requests_for(plans, only)
-        out, usage_, cost = llm.run_batch(client, items)
+        out, usage_, cost = llm.run_batch(client, items, a.batch or None)
         path = Path(f"runs/drafts_run{r}.json")
+        path.parent.mkdir(exist_ok=True)
         old = json.loads(path.read_text()) if path.exists() and only else {}
         old.update(out)
         path.write_text(json.dumps(old, indent=1, sort_keys=True) + "\n")

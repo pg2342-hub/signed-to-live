@@ -42,11 +42,22 @@ def compact(agencies):
     """One short row per agency for the page's search, same fields the Python plan reads."""
     rows = []
     for a in agencies:
-        rows.append([
-            a["ccn"], a["name"], a["city"], a["state"], a["phone"], (a["ownership"] or "")[:1],
-            "".join("1" if s in a["services"] else "0" for s in SVC),
-            a["certified"], a["stars"], a["timely"], a["info_provider"], a["episodes"],
-        ])
+        rows.append(
+            [
+                a["ccn"],
+                a["name"],
+                a["city"],
+                a["state"],
+                a["phone"],
+                (a["ownership"] or "")[:1],
+                "".join("1" if s in a["services"] else "0" for s in SVC),
+                a["certified"],
+                a["stars"],
+                a["timely"],
+                a["info_provider"],
+                a["episodes"],
+            ]
+        )
     return rows
 
 
@@ -59,11 +70,19 @@ def drafts_report(plans):
         for p in plans:
             k = rec.get(f"kickoff-{p['ccn']}")
             if k is not None:
-                rows.append({"ccn": p["ccn"], "kind": "kickoff", "problems": drafts.check("kickoff", drafts.kickoff_input(p), k)})
+                rows.append(
+                    {
+                        "ccn": p["ccn"],
+                        "kind": "kickoff",
+                        "problems": drafts.check("kickoff", drafts.kickoff_input(p), k),
+                    }
+                )
             st = usage.check(p)
             if st["stalled"] and f"nudge-{p['ccn']}" in rec:
                 nd = rec[f"nudge-{p['ccn']}"]
-                rows.append({"ccn": p["ccn"], "kind": "nudge", "problems": drafts.check("nudge", drafts.nudge_input(p, st), nd)})
+                rows.append(
+                    {"ccn": p["ccn"], "kind": "nudge", "problems": drafts.check("nudge", drafts.nudge_input(p, st), nd)}
+                )
         runs[n] = {
             "drafts": len(rows),
             "passed": sum(not r["problems"] for r in rows),
@@ -82,13 +101,15 @@ def main():
         st = usage.check(p)
         k = rec.get(f"kickoff-{p['ccn']}")
         nd = rec.get(f"nudge-{p['ccn']}") if st["stalled"] else None
-        test.append({
-            "ccn": p["ccn"],
-            "kickoff": {**k, "problems": drafts.check("kickoff", drafts.kickoff_input(p), k)} if k else None,
-            "nudge": {**nd, "problems": drafts.check("nudge", drafts.nudge_input(p, st), nd)} if nd else None,
-            "weeks": st["weeks"],
-            "stalled": [s["discipline"] for s in st["stalled"]],
-        })
+        test.append(
+            {
+                "ccn": p["ccn"],
+                "kickoff": {**k, "problems": drafts.check("kickoff", drafts.kickoff_input(p), k)} if k else None,
+                "nudge": {**nd, "problems": drafts.check("nudge", drafts.nudge_input(p, st), nd)} if nd else None,
+                "weeks": st["weeks"],
+                "stalled": [s["discipline"] for s in st["stalled"]],
+            }
+        )
     passes = [json.loads(x.read_text()) for x in sorted(Path("runs").glob("hubspot_pass*.json"))]
     spend = json.loads(Path("out/spend.json").read_text()) if Path("out/spend.json").exists() else []
     out = {
@@ -106,7 +127,9 @@ def main():
     Path("docs").mkdir(exist_ok=True)
     Path("docs/agencies.json").write_text(json.dumps(compact(agencies), separators=(",", ":")) + "\n")
     n = out["national"]
-    print(f"{n['agencies']} agencies, {n['sized']} sized; test {len(test)}; draft runs {sorted(out['draft_runs'])}; passes {len(passes)}")
+    print(
+        f"{n['agencies']} agencies, {n['sized']} sized; test {len(test)}; draft runs {sorted(out['draft_runs'])}; passes {len(passes)}"
+    )
 
 
 if __name__ == "__main__":

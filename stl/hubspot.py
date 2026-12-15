@@ -185,7 +185,9 @@ class Hub:
         want = "At risk" if stall["stalled"] else "Live"
         if stage_now in (stages["At risk"], stages["Live"], stages["Adoption confirmed"]):
             return False
-        self.h("PATCH", f"/crm/v3/objects/tickets/{ticket_id}", json={"properties": {"hs_pipeline_stage": stages[want]}})
+        self.h(
+            "PATCH", f"/crm/v3/objects/tickets/{ticket_id}", json={"properties": {"hs_pipeline_stage": stages[want]}}
+        )
         self.log.append({"write": "ticket_stage", "to": want})
         if stall["stalled"]:
             self._note_or_task(ticket_id, check_date, "Adoption note draft", nudge)

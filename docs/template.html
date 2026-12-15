@@ -1,0 +1,308 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Signed to live</title>
+<meta name="description" content="Pick any of 12,409 Medicare-certified home health agencies and see the rollout an implementation autopilot opens in HubSpot the day it signs.">
+<style>
+.head h1{margin:24px 0 12px}
+.head .lead{max-width:50em;margin:0}
+/* workspace: agency and settings on the left, the HubSpot ticket on the right */
+.desk{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:20px 24px;align-items:start;margin-top:28px}
+.pane{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:20px 22px;min-width:0}
+.pane label{display:block;font:500 14px/1.3 var(--sans);margin:0 0 8px}
+.pane input[type=search]{display:block;width:100%;padding:11px 13px;border-radius:12px;font:15px/1.4 var(--sans);background:#fff;border:1px solid var(--rule)}
+.hits{list-style:none;margin:8px 0 0;padding:0;max-height:250px;overflow:auto;border-radius:12px}
+.hits li{margin:0}
+.hits button{all:unset;box-sizing:border-box;display:block;width:100%;padding:8px 10px;border-radius:10px;cursor:pointer;font-size:14px;line-height:1.35}
+.hits button:hover,.hits button:focus-visible{background:#fff;outline:1px solid var(--rule)}
+.hits small{display:block;font:12px/1.4 var(--mono);color:var(--ink-2)}
+.exlab{font:500 13px/1.3 var(--sans);margin:18px 0 8px}
+.exlist{display:flex;flex-wrap:wrap;gap:6px}
+.ex{min-height:34px;padding:0 12px;font:400 13px/1.2 var(--sans);background:#fff}
+.ex[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.knob{margin-top:18px}
+.knob output{float:right;font:500 13px/1.3 var(--mono)}
+.knob input{width:100%;accent-color:var(--green)}
+.knob p{margin:2px 0 0;font-size:12.5px;color:var(--ink-2)}
+/* the ticket */
+.ticket{border:1px solid var(--rule);border-radius:16px;background:#fff;box-shadow:0 24px 48px -32px rgb(27 26 23/.35);min-width:0;overflow:hidden}
+.thead{display:flex;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;padding:22px 26px 16px;border-bottom:1px solid var(--rule)}
+.thead h2{all:unset;display:block;font:400 26px/1.15 var(--serif)}
+.tsub{font:12.5px/1.5 var(--mono);color:var(--ink-2);margin-top:6px}
+.stage{display:inline-flex;align-items:center;min-height:30px;padding:0 14px;border-radius:999px;font:500 12.5px/1 var(--mono);letter-spacing:.04em;border:1px solid var(--ink);white-space:nowrap;align-self:flex-start}
+.stage.ok{background:var(--green-wash);border-color:var(--green-wash);color:var(--green)}
+.stage.risk{background:var(--ink);color:var(--paper)}
+.stage.late{border-style:dashed}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 18px;margin:0;padding:14px 26px;border-bottom:1px solid var(--rule);background:#f7f7f5}
+.facts dt{font-size:12px;color:var(--ink-2)}
+.facts dd{margin:2px 0 0;font:300 24px/1.1 var(--serif);font-variant-numeric:tabular-nums}
+.facts dd small{font:12px/1.3 var(--sans);color:var(--ink-2);display:block;margin-top:2px}
+.tbody{padding:6px 26px 22px}
+.tbody h3{font:500 14.5px/1.35 var(--sans);margin:20px 0 0;padding-bottom:8px;border-bottom:1px solid var(--ink)}
+.gantt{display:block;width:100%;height:auto;margin-top:10px}
+.gantt text{font:11.5px var(--mono);fill:var(--ink-2)}
+.gantt .lab{font:12.5px var(--sans);fill:var(--ink)}
+.tasks{list-style:none;margin:0;padding:0}
+.tasks li{display:grid;grid-template-columns:7.2em minmax(0,1fr) auto;gap:4px 14px;padding:9px 0;border-bottom:1px solid var(--rule);margin:0;font-size:14px;align-items:baseline}
+.tasks .d{font:12.5px var(--mono);color:var(--ink-2)}
+.pri{font:500 11px/1.6 var(--mono);padding:0 8px;border-radius:999px;border:1px solid var(--rule);color:var(--ink-2)}
+.pri.high{border-color:var(--ink);color:var(--ink)}
+.flags{list-style:none;margin:0;padding:0}
+.flags li{padding:10px 0;border-bottom:1px solid var(--rule);font-size:14px;margin:0}
+.flags li.none{color:var(--ink-2)}
+.mail{margin-top:12px;border:1px solid var(--rule);border-radius:12px;overflow:hidden}
+.mail .mh{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:10px 14px;background:#f7f7f5;border-bottom:1px solid var(--rule);font-size:13px}
+.mail pre{margin:0;padding:14px;white-space:pre-wrap;font:14px/1.55 var(--sans);background:#fff;border:0;border-radius:0}
+.chk{font:500 11.5px/1.6 var(--mono);padding:0 8px;border-radius:999px}
+.chk.pass{background:var(--green-wash);color:var(--green)}
+.chk.held{background:var(--ink);color:var(--paper)}
+.muted{color:var(--ink-2);font-size:14px;margin:10px 0 0}
+.adopt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:12px}
+.adopt div{border:1px solid var(--rule);border-radius:12px;padding:12px 14px}
+.adopt b{font:500 13px var(--sans)}
+.bars{display:flex;align-items:flex-end;gap:6px;height:64px;margin-top:8px;position:relative}
+.bars i{flex:1;background:var(--green);border-radius:4px 4px 0 0;position:relative}
+.bars i.low{background:var(--paper);outline:1.5px solid var(--ink);outline-offset:-1.5px}
+.bars .line{position:absolute;left:0;right:0;border-top:1px dashed var(--ink-2)}
+.wk{display:flex;gap:6px;font:11px var(--mono);color:var(--ink-2);margin-top:4px}.wk span{flex:1;text-align:center}
+/* below the tool */
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:56px;align-items:start;margin-top:16px}
+.side{position:sticky;top:24px;margin-top:64px;display:grid;gap:22px;font-size:14px;color:var(--ink-2)}
+.side h3{margin:0 0 6px;font:500 13px/1.3 var(--sans);color:var(--ink)}
+.side p{margin:0}
+.side nav a{display:block;padding:5px 0;color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--rule-soft)}
+.side nav a:hover{color:var(--ink)}
+.side pre{font-size:12px;margin:6px 0 0}
+.content section{scroll-margin-top:16px}
+.point{font-size:17px;max-width:42em;margin:0 0 20px}
+.res{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;overflow:hidden}
+.rrow{display:grid;grid-template-columns:minmax(0,15em) 8em minmax(0,1fr);gap:20px;align-items:baseline;padding:18px 22px}
+.rrow+.rrow{border-top:1px solid var(--rule-soft)}
+.rrow .what{font-weight:500;font-size:15px;line-height:1.4}
+.rrow .score{font:400 15px/1 var(--sans);color:var(--ink-2);white-space:nowrap}
+.rrow .score b{font:300 30px/1 var(--serif);color:var(--ink);font-variant-numeric:tabular-nums}
+.rrow p{margin:0;font-size:14.5px;color:var(--ink-2)}
+.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.step{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:18px 20px;min-width:0}
+.step h3{margin:0 0 6px;font:300 21px/1.25 var(--serif);display:flex;gap:10px;align-items:baseline}
+.step h3 span{font:400 15px/1 var(--serif);color:var(--green)}
+.step p{margin:0;font-size:14.5px;color:var(--ink-2)}
+.note{color:var(--ink-2);font-size:15px;max-width:44em;margin-top:14px}
+.dist{display:block;width:100%;height:auto;margin-top:8px}
+.dist text{font:12px var(--mono);fill:var(--ink-2)}
+ul.lim{margin:0;padding-left:20px;max-width:46em}
+ul.lim li{margin-bottom:10px}
+@media (max-width:1000px){.layout{grid-template-columns:minmax(0,1fr);gap:0}.side{position:static;margin-top:48px}}
+@media (max-width:860px){.desk{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:1fr}.rrow{grid-template-columns:minmax(0,1fr) auto}.rrow p{grid-column:1/-1}}
+@media (max-width:560px){.tasks li{grid-template-columns:6.4em minmax(0,1fr)}.tasks .pri{display:none}.adopt{grid-template-columns:1fr}.thead,.tbody,.facts{padding-left:18px;padding-right:18px}}
+</style></head><body><main>
+
+<div class="head">
+<h1>Signed to live</h1>
+<p class="lead">The day a home health agency signs, this opens its rollout in HubSpot. It reads the agency's public Medicare record, works out how many nurses and therapists need training and when, creates the implementation ticket with a task per milestone and a kickoff email draft, then checks weekly charting after go-live and flags any discipline that stalls.</p>
+</div>
+
+<div class="desk" id="tool">
+<div class="pane">
+  <label for="q">Pick any Medicare-certified agency</label>
+  <input type="search" id="q" placeholder="Name, city, state or CCN" autocomplete="off">
+  <ul class="hits" id="hits" aria-live="polite"></ul>
+  <p class="exlab">Or one of the 50 test deals run in HubSpot</p>
+  <div class="exlist" id="exs"></div>
+  <div class="knob"><label for="beyond">Patients per Medicare fee-for-service patient <output id="beyondv"></output></label>
+    <input type="range" id="beyond" min="1" max="4" step="0.25"><p>Medicare Advantage and other payers. An assumption; CMS counts only fee-for-service episodes.</p></div>
+  <div class="knob"><label for="perwk">Visits per clinician per week <output id="perwkv"></output></label>
+    <input type="range" id="perwk" min="15" max="35" step="1"><p>Full-time in-person visits. An assumption; agencies set their own productivity standard.</p></div>
+</div>
+<article class="ticket" id="ticket" aria-live="polite"></article>
+</div>
+
+<div class="layout">
+<div class="content">
+<section id="results">
+  <h2>What it did in a real HubSpot account</h2>
+  <p class="point" id="respoint"></p>
+  <div class="res" id="res"></div>
+  <p class="note" id="resnote"></p>
+</section>
+
+<section id="how">
+  <h2>How it works</h2>
+  <div class="steps">
+    <div class="step"><h3><span>1</span>Watch for signed deals</h3><p>Each pass reads every deal in HubSpot marked <b>Closed won</b>. The deal carries the agency's CMS Certification Number, and a deal that already has an implementation ticket is skipped, so a second pass writes nothing.</p></div>
+    <div class="step"><h3><span>2</span>Size it in code</h3><p>Two years of Medicare episodes from CMS, MedPAC's visits per 30-day period (4.1 nursing, 3.8 therapy) and the two assumptions on the left give weekly visits, then nurses and therapists to train in groups of 10, two sessions a day. No model touches a number.</p></div>
+    <div class="step"><h3><span>3</span>Open the rollout</h3><p>It creates the company, an <b>Implementation</b> ticket on its own pipeline, a dated task for each milestone, and what to raise at kickoff, drawn from the agency's own CMS measures against the national rate.</p></div>
+    <div class="step"><h3><span>4</span>Draft, check, then post</h3><p>Claude writes the kickoff email and, for a stalled discipline, the nudge. Code checks every date, number and percentage against the plan, the three asks, length, and that nothing promises time saved. A draft that fails becomes a task to write it by hand.</p></div>
+  </div>
+</section>
+
+<section id="national">
+  <h2>Across all 12,409 agencies</h2>
+  <p class="point" id="natpoint"></p>
+  <svg class="dist" id="dist" viewBox="0 0 640 200" role="img" aria-label="Agencies by clinicians to train"></svg>
+  <p class="note" id="natnote"></p>
+</section>
+
+<section id="limits">
+  <h2>What it does not do</h2>
+  <ul class="lim">
+    <li>The clinician count is an estimate from Medicare volume, in full-time equivalents. Per-diem staff mean more people to train; the roster at kickoff replaces the estimate.</li>
+    <li>The weekly charting numbers are invented. No vendor's usage data is public, so a seeded simulation stands in to exercise the adoption check.</li>
+    <li>It drafts emails for a person to send. It never sends anything, and a held draft never reaches the ticket as ready.</li>
+    <li>The 50 test deals sit in a sandbox HubSpot account. The agencies are public CMS listings, not customers of anyone.</li>
+  </ul>
+</section>
+</div>
+
+<aside class="side" aria-label="About this build">
+  <nav aria-label="On this page"><a href="#tool">Try an agency</a><a href="#results">The HubSpot run</a><a href="#how">How it works</a><a href="#national">All agencies</a><a href="#limits">What it does not do</a></nav>
+  <div><h3>Data</h3><p>Agencies: CMS Care Compare, Home Health Care Agencies, October 2026 file (episodes cover 2023 to 2024, quality measures 2025). Visit mix: MedPAC March 2026 report, chapter 8. Clinician productivity, patients beyond Medicare fee-for-service and the weekly charting numbers are assumptions or invented, as marked.</p></div>
+  <div><h3>Run it yourself</h3><p>Python 3.12. The plans, checks and page rebuild from the repo without keys.</p><pre>pip install -r requirements.txt
+python scripts/assemble.py
+python scripts/build_page.py
+python -m pytest -q tests</pre></div>
+  <div><a class="pill" href="https://github.com/pg2342-hub/signed-to-live">Code on GitHub</a></div>
+</aside>
+</div>
+</main>
+<script src="plan.js"></script>
+<script>
+const R = /*RESULTS*/null;
+const C = R.config;
+const SIGNED = R.signed;
+const TEST = Object.fromEntries(R.test.map(t => [t.ccn, t]));
+let ROWS = [], current = null;
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const KEEP = new Set(["LLC","INC","HH","HHA","PC","LP","LLP","PLLC","II","III","USA","DBA"]);
+const pretty = n => n.split(/\s+/).map(w => KEEP.has(w.replace(/[,.]/g,"").toUpperCase()) ? w.toUpperCase() : w.charAt(0).toUpperCase() + w.slice(1).toLowerCase()).join(" ");
+const md = iso => { const d = new Date(iso + "T12:00:00Z"); return d.toLocaleDateString("en-US", {month: "short", day: "numeric", timeZone: "UTC"}); };
+const fmt = n => n.toLocaleString("en-US");
+
+function render(row) {
+  current = row;
+  const a = Plan.agency(row);
+  const beyond = +$("#beyond").value, perwk = +$("#perwk").value;
+  const p = Plan.build(a, SIGNED, C, beyond, perwk);
+  const t = TEST[a.ccn];
+  const isDefault = beyond === C.BEYOND_FFS && perwk === C.VISITS_PER_CLINICIAN_WEEK;
+  let stage = p.on_target ? ["Kickoff", ""] : ["Kickoff, past 14-day target", "late"];
+  if (t && isDefault) stage = t.stalled.length ? ["At risk", "risk"] : ["Live", "ok"];
+  const sz = p.size;
+  const facts = sz.known ? `
+    <div><dt>Visits a week</dt><dd>${fmt(sz.visits_per_week)}<small>all payers, estimated</small></dd></div>
+    <div><dt>Nurses to train</dt><dd>${sz.nurses}<small>full-time equivalent</small></dd></div>
+    <div><dt>Therapists to train</dt><dd>${sz.therapists}<small>PT, OT and speech</small></dd></div>
+    <div><dt>Go-live</dt><dd>${md(p.live_date)}<small>business day ${p.live_day}</small></dd></div>` : `
+    <div><dt>Visits a week</dt><dd>?<small>no CMS episode count</small></dd></div>
+    <div><dt>Clinicians</dt><dd>?<small>from the roster</small></dd></div>
+    <div><dt>Training</dt><dd>1<small>group to start</small></dd></div>
+    <div><dt>Go-live</dt><dd>${md(p.live_date)}<small>business day ${p.live_day}</small></dd></div>`;
+  const tasks = p.milestones.map(m => `<li><span class="d">${md(m.date)} · day ${m.day}</span><span>${esc(m.title)}</span><span class="pri ${["kickoff","access","live"].includes(m.key) ? "high" : ""}">${["kickoff","access","live"].includes(m.key) ? "HIGH" : "MEDIUM"}</span></li>`).join("");
+  const flags = p.flags.length ? p.flags.map(f => `<li>${esc(f.text)}</li>`).join("") : `<li class="none">Nothing unusual in the agency's CMS measures.</li>`;
+  $("#ticket").innerHTML = `
+    <div class="thead"><div><h2>Implementation: ${esc(pretty(p.name))}</h2>
+      <div class="tsub">CCN ${p.ccn} · ${esc(pretty(p.city))}, ${p.state} · ${esc((p.ownership || "ownership not listed").toLowerCase())}${p.stars ? " · " + p.stars + " stars" : ""} · signed ${md(SIGNED)}</div></div>
+      <span class="stage ${stage[1]}">${stage[0]}</span></div>
+    <dl class="facts">${facts}</dl>
+    <div class="tbody">
+      <h3>Timeline, business days from signature</h3>${gantt(p)}
+      <h3>Tasks on the ticket</h3><ul class="tasks">${tasks}</ul>
+      <h3>Raise at kickoff</h3><ul class="flags">${flags}</ul>
+      <h3>Kickoff email</h3>${mail(t && t.kickoff, isDefault, "kickoff")}
+      ${t && isDefault && t.stalled.length ? `<h3>Weekly charting after go-live</h3>${adopt(t)}${mail(t.nudge, true, "nudge")}` : ""}
+      ${t && isDefault && !t.stalled.length ? `<h3>Weekly charting after go-live</h3>${adopt(t)}` : ""}
+    </div>`;
+  document.querySelectorAll(".ex").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.ccn === a.ccn)));
+}
+
+function gantt(p) {
+  const W = 640, L = 150, max = 46, x = d => L + (W - L - 12) * d / max;
+  const rows = p.milestones;
+  const H = 22 * rows.length + 34;
+  let s = `<svg class="gantt" viewBox="0 0 ${W} ${H}" role="img" aria-label="Rollout timeline">`;
+  for (const d of [0, 10, 20, 30, 40]) s += `<line x1="${x(d)}" x2="${x(d)}" y1="4" y2="${H - 20}" stroke="var(--rule)"/><text x="${x(d)}" y="${H - 6}" text-anchor="middle">${d}</text>`;
+  s += `<line x1="${x(C.TARGET_LIVE_DAY)}" x2="${x(C.TARGET_LIVE_DAY)}" y1="4" y2="${H - 20}" stroke="var(--green)" stroke-dasharray="4 3"/><text x="${x(C.TARGET_LIVE_DAY) + 4}" y="12" fill="var(--green)">14-day target</text>`;
+  rows.forEach((m, i) => {
+    const y = 18 + i * 22;
+    const short = m.key.startsWith("wave") ? m.title.replace("Training: ", "") : {kickoff: "Kickoff call", access: "EMR access, roster", live: "Go-live", adoption: "Adoption check", value: "Value review"}[m.key];
+    s += `<text class="lab" x="0" y="${y + 4}">${esc(short)}</text>`;
+    const live = m.key === "live";
+    s += `<rect x="${x(0)}" y="${y - 3}" width="${Math.max(2, x(m.day) - x(0))}" height="2" fill="var(--rule)"/>`;
+    s += `<circle cx="${x(m.day)}" cy="${y - 2}" r="${live ? 6 : 4.5}" fill="${live ? (p.on_target ? "var(--green)" : "var(--ink)") : "var(--ink)"}"/>`;
+  });
+  return s + "</svg>";
+}
+
+function mail(d, isDefault, kind) {
+  if (!d || !isDefault) {
+    const why = !isDefault ? "Drafts are written for the default settings. Reset the two sliders to see the recorded draft." : "Claude writes this when the deal closes in HubSpot. The 50 test deals have recorded drafts; pick one above to read it.";
+    return `<p class="muted">${why}</p>`;
+  }
+  const ok = !d.problems.length;
+  return `<div class="mail"><div class="mh"><span><b>Subject:</b> ${esc(d.subject)}</span><span class="chk ${ok ? "pass" : "held"}">${ok ? "PASSED CHECKS, ON THE TICKET" : "HELD: " + esc(d.problems.join("; "))}</span></div><pre>${esc(d.body)}</pre></div>`;
+}
+
+function adopt(t) {
+  return `<div class="adopt">` + Object.entries(t.weeks).map(([disc, d]) => {
+    const line = 64 * C.STALL_SHARE;
+    const bars = d.active.map(a => `<i class="${a < C.STALL_SHARE * d.clinicians ? "low" : ""}" style="height:${Math.max(3, 64 * a / d.clinicians)}px" title="${a} of ${d.clinicians}"></i>`).join("");
+    return `<div><b>${disc === "nurses" ? "Nurses" : "Therapists"}</b> <span class="muted">charting each week, of ${d.clinicians}</span><div class="bars">${bars}<span class="line" style="bottom:${line}px"></span></div><div class="wk">${d.active.map((a, i) => `<span>wk ${i + 1}: ${a}</span>`).join("")}</div></div>`;
+  }).join("") + `</div><p class="muted">Invented weekly numbers (seeded). Dashed line: ${Math.round(C.STALL_SHARE * 100)}% of the discipline; two weeks under it moves the ticket to At risk.</p>`;
+}
+
+function search(q) {
+  q = q.trim().toLowerCase();
+  if (q.length < 2) { $("#hits").innerHTML = ""; return; }
+  const out = [];
+  for (const r of ROWS) {
+    if (r[0].includes(q) || r[1].toLowerCase().includes(q) || (r[2] + ", " + r[3]).toLowerCase().includes(q)) { out.push(r); if (out.length >= 30) break; }
+  }
+  $("#hits").innerHTML = out.length ? out.map(r => `<li><button type="button" data-ccn="${r[0]}">${esc(pretty(r[1]))}<small>${esc(pretty(r[2]))}, ${r[3]} · CCN ${r[0]}</small></button></li>`).join("") : `<li class="muted">No agency matches.</li>`;
+}
+
+function results() {
+  const passes = R.hubspot_passes, runs = R.draft_runs;
+  const rows = [];
+  if (passes.length) {
+    const p1 = passes[0], last = passes[passes.length - 1];
+    rows.push([`Rollouts opened from ${p1.won_deals_read} won deals`, p1.rollouts_opened, `Pass 1 wrote ${fmt(p1.write_total)} objects and links: ${Object.entries(p1.writes).map(([k, v]) => `${v} ${k}`).join(", ")}. ${p1.api_calls} API calls.`]);
+    rows.push([`Writes on pass ${last.pass}`, last.write_total, `Same deals, same account. Every deal already had its ticket, so nothing was created twice.`]);
+  }
+  const ks = Object.keys(runs).sort();
+  if (ks.length) {
+    const tot = ks.map(k => runs[k]);
+    rows.push([`Drafts that passed every check, ${ks.length} runs`, tot.map(r => r.passed).join(", "), `Out of ${tot[0].drafts} drafts a run (a kickoff for each of 50 agencies, a nudge for each stalled rollout). Held drafts become a write-by-hand task.`]);
+  }
+  $("#res").innerHTML = rows.map(r => `<div class="rrow"><div class="what">${r[0]}</div><div class="score"><b>${r[1]}</b></div><p>${r[2]}</p></div>`).join("") || `<div class="rrow"><p>The HubSpot run is recorded here once it has run.</p></div>`;
+  const stalled = R.test.filter(t => t.stalled.length).length;
+  $("#respoint").textContent = `50 test agencies were marked as won deals in a sandbox HubSpot account, spread across sizes and states. The autopilot opened a rollout for each, then ran the weekly check: ${stalled} moved to At risk with a drafted nudge, the rest to Live.`;
+  $("#resnote").textContent = R.spend_usd ? `Claude (claude-opus-5-5, Message Batches API) cost $${R.spend_usd.toFixed(2)} for ${R.draft_requests} drafts across every run.` : "";
+}
+
+function national() {
+  const n = R.national;
+  $("#natpoint").textContent = `CMS has two years of episodes for ${fmt(n.sized)} of ${fmt(n.agencies)} agencies. At the default settings, the median one needs ${n.median_charting_clinicians} clinicians trained, and ${fmt(n.on_target)} of those ${fmt(n.sized)} fit inside the 14-day go-live target.`;
+  const W = 640, H = 200, L = 120, bw = 64, max = Math.max(...n.bands.map(b => b.n));
+  let s = "";
+  n.bands.forEach((b, i) => {
+    const y = 14 + i * 36, w = (W - L - 70) * b.n / max;
+    const lab = b.hi > 1000 ? `${b.lo} or more` : `${b.lo} to ${b.hi}`;
+    s += `<text x="${L - 10}" y="${y + 15}" text-anchor="end">${lab}</text><rect x="${L}" y="${y}" width="${w}" height="22" rx="4" fill="${b.lo >= 40 ? "var(--ink)" : "var(--green)"}"/><text x="${L + w + 8}" y="${y + 15}">${fmt(b.n)}</text>`;
+  });
+  $("#dist").innerHTML = s;
+  $("#natnote").textContent = `Clinicians to train per agency (nurses plus therapists, full-time equivalent). Agencies over 40 get a super-user flag. From their own CMS measures, ${fmt(n.late_start)} of ${fmt(n.with_timely)} agencies start care on time more than 3 points under the national rate, and ${fmt(n.handoff_gap)} of ${fmt(n.with_info)} send health information to the next provider more than 10 points under it. Both become items to raise at kickoff.`;
+}
+
+$("#beyond").value = C.BEYOND_FFS; $("#perwk").value = C.VISITS_PER_CLINICIAN_WEEK;
+const sync = () => { $("#beyondv").textContent = (+$("#beyond").value).toFixed(2); $("#perwkv").textContent = $("#perwk").value; if (current) render(current); };
+$("#beyond").addEventListener("input", sync); $("#perwk").addEventListener("input", sync);
+$("#q").addEventListener("input", e => search(e.target.value));
+$("#hits").addEventListener("click", e => { const b = e.target.closest("button"); if (b) render(ROWS.find(r => r[0] === b.dataset.ccn)); });
+$("#exs").addEventListener("click", e => { const b = e.target.closest(".ex"); if (b) render(ROWS.find(r => r[0] === b.dataset.ccn)); });
+results(); national(); sync();
+fetch("agencies.json").then(r => r.json()).then(rows => {
+  ROWS = rows;
+  const ex = /*EXAMPLES*/[];
+  $("#exs").innerHTML = ex.map(e => `<button type="button" class="ex" data-ccn="${e.ccn}" aria-pressed="false">${esc(e.label)}</button>`).join("");
+  render(ROWS.find(r => r[0] === ex[0].ccn));
+});
+</script></body></html>

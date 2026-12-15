@@ -39,4 +39,8 @@ def run_pass(hub, plans, rec):
         nd = checked("nudge", drafts.nudge_input(p, st), rec.get(f"nudge-{ccn}")) if st["stalled"] else None
         check_day = next(x["date"] for x in p["milestones"] if x["key"] == "adoption")
         moved += hub.weekly(tid, stage_now, stages, st, check_day, nd)
-    return {"won_deals_read": len(deals), "rollouts_opened": sum(1 for w in hub.log if w["write"] == "tickets"), "tickets_moved": moved}
+    return {
+        "won_deals_read": len(deals),
+        "rollouts_opened": sum(1 for w in hub.log if w["write"] == "tickets"),
+        "tickets_moved": moved,
+    }
